@@ -10,7 +10,7 @@ site:
     healing: "Grace's Recovery Corner"
     hate: "Grace's Complaint Department"
   note:
-    healing: "personal recovery page · last revised July 19, 2026"
+    healing: "personal recovery page · last revised July 29, 2026"
     hate: "unauthorized repository for orthopedic contempt"
   browser_title:
     healing: "Grace's Recovery Corner"
@@ -18,14 +18,14 @@ site:
 
 header:
   status:
-    healing: "Grace · Day 3 · Healing"
-    hate: "Grace · Day 3 · Hostile"
+    healing: "Grace · Day 13 · Healing"
+    hate: "Grace · Day 13 · Hostile"
   headline:
-    healing: "Resting up, healing on schedule"
-    hate: "Horizontal. Furious. Betrayed by My Own Leg."
+    healing: "Slightly encouraged, thoroughly confused"
+    hate: "Encouraged against my better judgment"
   updated:
-    healing: "Updated July 19 · a little sore but okay"
-    hate: "Updated July 19 · healing under protest"
+    healing: "Updated July 29 · sutures out, PT started, still swollen but walking"
+    hate: "Updated July 29 · sutures out, knee now leaking, walking under duress"
 
 navigation:
   - id: home
@@ -67,8 +67,8 @@ home:
       healing: "Now and next"
       hate: "Terms of surrender"
     upcoming_title:
-      healing: "Coming up"
-      hate: "Scheduled indignities"
+      healing: "Coming up (penciled in)"
+      hate: "Scheduled indignities (provisional)"
     upcoming:
       - date: "Jul 22"
         text:
@@ -86,6 +86,15 @@ home:
       healing: "Latest"
       hate: "Fresh charges"
     latest:
+      - date: "July 29"
+        text:
+          healing: >-
+            Started PT today. Told my PT the exit goal is a pistol squat (aiming
+            high). Sutures out yesterday, still swollen, but walking with no
+            crutches or brace. Slightly encouraged, thoroughly confused.
+          hate: >-
+            PT began. Exit criterion filed: one pistol squat. Sutures out, knee
+            leaking, still walking under protest.
       - date: "July 19"
         text:
           healing: >-
@@ -96,7 +105,7 @@ home:
             despise each other.
       - date: "July 17"
         text:
-          healing: "Surgery went well — no complications. Groggy but grateful."
+          healing: "Surgery went well, no complications. Groggy but grateful."
           hate: >-
             The knee was opened, corrected, and placed on probation. It remains
             ungrateful.
@@ -110,9 +119,28 @@ updates:
     hate: "Complaint log"
   introduction:
     healing: >-
-      Newest first. I add to this so you don't have to ask; check here anytime.
-    hate: "Read this before making me explain my own injury to you."
+      Newest first. The recent entries are real; the older ones are still being
+      backfilled from memory, so treat them as rough drafts for now.
+    hate: >-
+      Read this before making me explain my own injury to you. Older entries
+      remain under reconstruction.
   entries:
+    - date: "July 29"
+      text:
+        healing: >-
+          Started PT today and told my physical therapist my exit goal: a pistol
+          squat, something I couldn't do even before the injury, so we're aiming
+          high. Sutures came out yesterday, so the knee's a little bloody. Pain is
+          minimal now, mostly only when I fully straighten it. Swelling's hanging
+          on, especially on the outer side. No crutches, no brace. Walking,
+          sleeping fine, mentally coping. Slightly encouraged, thoroughly confused.
+        hate: >-
+          PT began. I informed the physical therapist that my exit criterion is a
+          pistol squat, a feat I could not perform before the injury either, so
+          expectations are calibrated accordingly. Sutures removed yesterday; the
+          knee now leaks in protest. Pain: minimal, strictly upon full extension.
+          Swelling: present, lateral, refusing to leave. No crutches, no brace.
+          Walking. Sleeping fine. Coping, allegedly.
     - date: "July 19"
       text:
         healing: >-
@@ -124,7 +152,7 @@ updates:
     - date: "July 17"
       text:
         healing: >-
-          Surgery went well — no complications. Doctor was happy with how
+          Surgery went well, no complications. Doctor was happy with how
           everything looked. Groggy but grateful.
         hate: >-
           Repair completed without complications. Still an appalling way to
@@ -141,81 +169,134 @@ updates:
 story:
   title:
     healing: "The story, once"
-    hate: "The indictment"
+    hate: "The case file"
   introduction:
-    healing: >-
-      So I never have to re-explain. Facts on the left, feelings on the right.
-    hate: "Facts on the left. Contempt on the right. No acquittals."
+    healing: "So I never have to re-explain it. The quick facts, and how it actually happened."
+    hate: "So I never have to recite it. Facts on file, events as recorded."
   facts_title:
-    healing: "What happened"
-    hate: "Cause of failure"
+    healing: "The quick version"
+    hate: "The facts on file"
   facts:
     - label: "The injury"
       text:
-        healing: "EDIT — e.g. torn ACL + meniscus playing soccer in June."
-        hate: "EDIT — ACL + meniscus, June. The joint abandoned its post."
+        healing: "Recurrent patellar (kneecap) dislocation. First in 2023 while bouldering, again in May 2026. A partial MPFL tear both times."
+        hate: "Recurrent patellar dislocation. 2023 (climbing) and May 2026 (dancing). Partial MPFL tear. Repeat offender."
     - label: "The surgery"
       text:
-        healing: "EDIT — e.g. arthroscopic ACL reconstruction on July 17."
-        hate: "EDIT — camera, drill, reconstruction. Mechanical correction of a biological failure."
+        healing: "July 17, 2026: an arthroscopic look inside the knee, plus a cartilage biopsy toward a possible future MACI cartilage repair."
+        hate: "July 17, 2026. Arthroscopic investigation and cartilage biopsy, filed toward a possible future MACI procedure."
+    - label: "What they found"
+      text:
+        healing: "Full-thickness cartilage loss on one region of the patella, a loose fragment floating in the joint, and an MPFL that's still partly damaged. Everything else looked healthy."
+        hate: "Full-thickness cartilage loss on the patella, one loose fragment loitering in the joint, MPFL still compromised. The rest of the knee: annoyingly fine."
     - label: "Recovery plan"
       text:
-        healing: "EDIT — crutches ~2 weeks, PT for a few months, back to normal-ish by fall."
-        hate: "EDIT — crutches, PT, months of compulsory reconciliation with the traitor limb."
+        healing: "PT started July 29. Follow-up with the surgeon in late August to decide next steps."
+        hate: "PT commenced July 29. Surgeon follow-up (sentencing) in late August."
   feelings_title:
-    healing: "How I'm feeling about it"
-    hate: "Statement for the prosecution"
+    healing: "How it happened"
+    hate: "Statement of events"
   feelings:
     healing: >-
-      EDIT — a few sentences in your own voice. What's been hard, what you're
-      looking forward to, what you're grateful for.
+      This goes back to the tail end of my PhD, when I picked up rock climbing,
+      something that genuinely terrified me, which was the whole point. Bouldering
+      one day, I dropped into a deep drop-knee, pushed off my foot, and dislocated
+      my kneecap. I was still on the wall, looked down, and was certain my leg was
+      broken from the angle of it. I came off, reset it myself, and an MRI later
+      showed a partial MPFL tear. Six weeks of PT and I was completely fine. Better
+      than fine, actually. I got seriously into fitness, got strong, dropped weight,
+      and felt more stable in my body than I ever had. Then, end of May 2026, I was
+      out dancing, several drinks in, and just stepped wrong. Same kneecap. I woke
+      up the next morning unable to straighten my leg, thinking: here we go again.
     hate: >-
-      EDIT — enter the grievance without perspective, reassurance, gratitude,
-      or a lesson.
+      The record begins at the tail end of the subject's PhD, when she took up rock
+      climbing voluntarily, for personal growth. Bouldering one day, she dropped
+      into a deep drop-knee, pushed off, and the patella left its post. She was
+      still on the wall, convinced the leg was broken. She came down, reset the
+      joint herself, and an MRI confirmed a partial MPFL tear. Six weeks of PT,
+      full recovery, no lesson retained. She proceeded to get strong, fit, and
+      dangerously confident. Then, end of May 2026, on a dance floor, adequately
+      inebriated, she stepped wrong. The same kneecap dislocated. She woke unable
+      to straighten the leg. The court was not surprised.
 
 journal:
   title:
     healing: "Journal"
     hate: "Hostile record"
   introduction:
-    healing: "Longer thoughts, when I feel like writing them. No pressure to read."
-    hate: "Statements entered without mitigation."
+    healing: "Longer thoughts, when I feel like writing them. Still under construction, like my knee, so there is not much here yet."
+    hate: "Statements entered without mitigation. This section is not yet operational; the record remains sealed."
   entries:
     - date:
-        healing: "July 18 — On asking for help"
-        hate: "July 18 — The humiliation of needing help"
+        healing: "Coming soon"
+        hate: "Pending"
       text:
         healing: >-
-          EDIT — write as much or as little as you want. This is your space. Add
-          new entries above this one.
-        hate: "EDIT — say the unforgivable version. Do not conclude anything."
+          Still writing this part. My knee is not the only thing that is a work in
+          progress. Check back once I have thoughts worth typing.
+        hate: >-
+          Entry pending. The record is not yet ready for the prosecution.
 
 help:
   title:
     healing: "If you're wondering how to help"
     hate: "Ways to be less useless"
   introduction:
-    healing: "Checking this page instead of texting already helps a lot. But if you're asking:"
-    hate: "If it creates more work for me, it is not help."
+    healing: "If you're reading this, you probably love me, and I love you right back. To make it easy, here are some specific things that genuinely help right now. Pick whichever one feels good to you."
+    hate: "You are here, therefore you care. Acceptable. Below are pre-approved ways to act on it. Select one."
   columns:
     - items:
-        - label: "Meals"
+        - label: "Get me out of the house"
           text:
-            healing: "EDIT: link a meal train, or ‘surprise me, I like X.’"
-            hate: "EDIT: bring edible food. Do not create a coordination problem."
-        - label: "Rides"
+            healing: >-
+              This is the big one. My usual reset (running, hiking, climbing) is
+              off the table, and being home all the time gets lonely. I love body
+              doubling, so invite me to cowork at a cafe, a brewery, a park,
+              wherever. We each do our own thing, together. Name a place and a time
+              and I'll almost always say yes.
+            hate: >-
+              The primary request. My standard coping mechanisms have been
+              confiscated and the couch is winning. Propose a cafe, a brewery, a
+              park, or a flat and boring walk, any location that is not this room.
+              Bring your own laptop and we work in parallel. State place and time.
+              Do not make me plan it.
+        - label: "Do something with me, not for me"
           text:
-            healing: "EDIT: PT on X days, could use a lift."
-            hate: "EDIT: arrive on time. Drive normally. Do not narrate traffic."
+            healing: >-
+              Come cook a meal with me, watch something, or just exist in the same
+              room while we each do our own thing. Shared activity that doesn't
+              need my leg. I don't need to be entertained; low-key is perfect.
+            hate: >-
+              Shared activity, nothing load-bearing. Cook here, watch something, or
+              coexist in parallel. Entertainment not required. Hovering not permitted.
+        - label: "Feed me without a quiz"
+          text:
+            healing: >-
+              If you want to bring or send food, wonderful, but just pick something.
+              Asking me to name my favorite meal is a decision I can't make right
+              now. Surprise me, I'm not picky.
+            hate: >-
+              Food is welcome; choosing it is your job. "What's your favorite meal"
+              is currently unanswerable. Bring something edible and take the
+              decision with you.
     - items:
-        - label: "Company"
+        - label: "Keep me in the loop"
           text:
-            healing: "EDIT: a visit, a funny meme, a voice memo. Low-key is perfect."
-            hate: "EDIT: be interesting or be brief."
-        - label: "Space"
+            healing: >-
+              Send memes, gossip, voice memos, anything that reminds me the world
+              is still turning. No reply expected. Talk to me about literally
+              anything other than my knee.
+            hate: >-
+              Transmit memes, gossip, and voice memos. No reply guaranteed. Topics
+              other than my knee are strongly preferred.
+        - label: "Space is also help"
           text:
-            healing: "EDIT: some days I just need rest, and that's okay."
-            hate: "EDIT: absence remains an excellent contribution."
+            healing: >-
+              Some days the right move is to leave me be, and that's genuinely okay.
+              Absence isn't rejection, and a note here is always welcome.
+            hate: >-
+              Some days, absence is the highest form of assistance. It will not
+              offend me. Leave a note if you must.
 
 note:
   title:
@@ -228,7 +309,7 @@ note:
     healing: "Send my note"
     hate: "Transmit"
   success:
-    healing: "Got it — thank you for checking in."
+    healing: "Got it, thank you for checking in."
     hate: "Filed."
   aside_title:
     healing: "A little note back"
