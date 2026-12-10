@@ -4,7 +4,7 @@ Personal site for [graceannwoods.com](https://graceannwoods.com), published with
 
 ## Recovery page
 
-The recovery page lives at `/recovery/`. Its copy is kept separately from the HTML so Grace only needs to edit one file:
+The recovery page lives at `/projects/recovery/` (`/recovery/` redirects there). Its copy is kept separately from the HTML so Grace only needs to edit one file:
 
 - Content: `_data/recovery.yml`
 - Editing guide: `RECOVERY_EDITING.md`
@@ -23,4 +23,4 @@ ruby scripts/validate_recovery.rb
 bundle exec jekyll serve
 ```
 
-Then open <http://127.0.0.1:4000/recovery/>.
+Then open <http://127.0.0.1:4000/projects/recovery/>.

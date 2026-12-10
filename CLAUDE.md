@@ -4,7 +4,7 @@ This is Grace Woods's existing Jekyll site. Preserve the root site, blog, résum
 
 ## Recovery page contract
 
-- Public route: `/recovery/`
+- Public route: `/projects/recovery/` (old `/recovery/` redirects via `redirect_from`, keeping `#tab` hashes)
 - Editable copy: `_data/recovery.yml`
 - Template: `recovery/index.html`
 - Styles: `assets/css/recovery.css`
@@ -25,7 +25,7 @@ ruby scripts/validate_recovery.rb
 bundle exec jekyll serve
 ```
 
-Open <http://127.0.0.1:4000/recovery/>.
+Open <http://127.0.0.1:4000/projects/recovery/>.
 
 Before proposing a change:
 

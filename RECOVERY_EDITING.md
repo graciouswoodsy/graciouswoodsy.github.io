@@ -1,6 +1,6 @@
 # Editing the recovery page
 
-The recovery page is published at <https://graceannwoods.com/recovery/>.
+The recovery page is published at <https://graceannwoods.com/projects/recovery/>.
 
 All editable recovery copy lives in `_data/recovery.yml`. Ordinary content changes should not require editing HTML, CSS, or JavaScript.
 
@@ -69,6 +69,6 @@ ruby scripts/validate_recovery.rb
 bundle exec jekyll serve
 ```
 
-Open <http://127.0.0.1:4000/recovery/>. Test both modes, every tab, the cat, and the note form before publishing.
+Open <http://127.0.0.1:4000/projects/recovery/>. Test both modes, every tab, the cat, and the note form before publishing.
 
 Merging a pull request into `main` triggers GitHub Pages to rebuild the site.

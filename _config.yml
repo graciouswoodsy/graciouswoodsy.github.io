@@ -1,22 +1,40 @@
 title: Grace Woods
 description: A human that likes building things and helping people
+lang: en_US
+
+# Link previews (jekyll-seo-tag). Share image is a placeholder.
+twitter:
+  username: graciouswoodsy
+social:
+  name: Grace Woods
+  links:
+    - https://www.linkedin.com/in/graceannwoods
+    - https://twitter.com/graciouswoodsy
+    - https://github.com/graciouswoodsy
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/share-default.png
 baseurl: ""
-url: "https://graciouswoodsy.github.io"
+url: "https://graceannwoods.com"
 
 # Build settings
 markdown: kramdown
 theme: minima  # Using minima theme instead of primer
-permalink: /blog/:year/:month/:day/:title/
+permalink: /writing/:year/:month/:day/:title/
 
 # Blog settings
 paginate: 5
-paginate_path: "/blog/page:num/"
+paginate_path: "/writing/page:num/"
 
 # Plugins
 plugins:
   - jekyll-feed
   - jekyll-sitemap
   - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-redirect-from
 
 # Exclude files from processing
 exclude:
