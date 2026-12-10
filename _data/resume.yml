@@ -1,0 +1,54 @@
+# Web résumé content (from Grace's Nov 2026 résumé draft). Edit here, not in resume/index.html.
+tagline: neurotechnologist · phd, applied physics, stanford
+pdf: ""   # set to a path like /assets/grace-woods-resume.pdf to show the download button
+summary: >-
+  Technical leader and multidisciplinary engineer who builds complex systems end to end, setting technical
+  direction and doing the hands-on work. I take deep technical problems from first principles through
+  development to production, across process, materials, testing and characterization, integration,
+  mechanical, and manufacturing. For 7+ years, from graduate school into early-stage startups, I've built
+  programs from near zero and moved fast into unfamiliar domains. My deepest hands-on expertise is in
+  minimally invasive implantable neurotechnology.
+experience:
+  - title: Senior Process Engineer
+    org: Precision Neuroscience
+    dates: Jul 2025 – present
+    bullets:
+      - Owned a de-risking program for next-generation neurotechnology. Traced a program risk to a source outside the path under investigation, scoped a full process-stack redevelopment, and led planning, resourcing, and execution of the approved plan.
+      - Sourced critical material from an external vendor and owned it through validation, receiving, and integration into the in-house process.
+      - Directed technical input from five to six engineers across system test, mechanical, and process, across sites and up the management chain, without formal authority, turning it into decision-ready plans.
+      - Mentored and onboarded process engineers to work independently.
+  - title: Process Engineer
+    org: Precision Neuroscience
+    dates: Jul 2024 – Jul 2025
+    bullets:
+      - Led experimental design across parallel material and device evaluations for clinical, mechanical, and next-generation product workstreams, and drove down-selection for next-generation devices. Promoted to Senior within a year.
+      - Owned local process development and the pipeline from in-house development to the manufacturing facility, integrating process changes against recurring design changes.
+education:
+  - title: PhD, Applied Physics
+    org: Stanford University
+    dates: 2018 – 2023
+    bullets:
+      - Built and validated flexible mesh-electronics neural implants end to end, from device fabrication through in-vivo experiments to large-scale computational analysis.
+      - Redesigned device connectorization from a manual one-to-one method to a scalable silk-screen process with a standardized connector, raising bonding yield and chronic signal quality.
+      - Ran a longitudinal study of single-neuron activity through the onset of neurodegeneration in an Alzheimer's rodent model, with a custom virtual-reality rig and an HPC analysis pipeline.
+    note: "Dissertation: Flexible Electronics as a Platform for Neuroscience: Exploring the Neural Dynamics of Aging, Neurodegeneration, and Novel Animal Models."
+  - title: MSc, Applied Physics
+    org: Stanford University
+    dates: "2022"
+  - title: BSc, Applied Physics, Summa Cum Laude
+    org: UC Santa Cruz
+    dates: "2017"
+publications:
+  - 'Woods, G.A., Rommelfanger, N.J., Hong, G. “Bioinspired materials for in vivo bioelectronic neural interfaces.” <i>Matter</i> 3(4), 1087–1113 (2020).'
+  - 'Shaykevich, D.A.*, Woods, G.A.*, O’Connell, L.A., Hong, G. “Chronic recording of brain activity in awake toads.” <i>Journal of Neuroscience Methods</i> 419, 110449 (2025). <span class="role-org">*co-first authors</span>'
+skills:
+  - name: Building
+    items: End-to-end R&D systems development · First-principles problem-solving · R&D-to-production transfer · Cross-disciplinary integration · Large-scale data analysis (HPC) · Design of experiments · Stage-gate decisions
+  - name: Leadership
+    items: Cross-functional technical leadership · Program scoping · Cross-site coordination · Mentorship and onboarding · Vendor and external-lab management
+  - name: Process & materials
+    items: Process development and integration · Cleanroom processing · Flexible bioelectronics and MEMS microfabrication · Connectorization and packaging · Materials down-selection · Yield and robustness
+  - name: Techniques
+    items: Photolithography · PVD, CVD · RIE · Wet etch and lift-off · Polyimide processing · Profilometry, ellipsometry, SEM, FTIR, XPS
+  - name: Software
+    items: Python data pipelines · AI-assisted development

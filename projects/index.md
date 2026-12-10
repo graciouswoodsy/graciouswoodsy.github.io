@@ -1,14 +1,16 @@
 ---
-layout: default
-title: Projects
+layout: site
+title: projects
+nav: projects
 permalink: /projects/
 ---
-
-<div class="hero">
-    <h1>Projects</h1>
+<header>
+  <h1 class="page-title"><span class="slash">/</span>projects</h1>
+  <div class="page-sub">things i build, for work and for fun</div>
+</header>
+{% include site/filters.html %}
+<div class="rows">
+  {% for p in site.data.projects %}
+    {% include site/item-row.html url=p.url title=p.title desc=p.desc tags=p.tags date=p.date %}
+  {% endfor %}
 </div>
-
-<section>
-    <h2><a href="/recovery/">Recovery Corner</a></h2>
-    <p>A personal page tracking my knee surgery recovery: milestones, journal entries, and ways to help.</p>
-</section>

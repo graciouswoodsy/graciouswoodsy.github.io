@@ -1,0 +1,27 @@
+---
+layout: site
+title: resume
+nav: resume
+permalink: /resume/
+traces: faint
+---
+{% assign r = site.data.resume %}
+<header class="resume-head">
+  <div>
+    <h1 class="page-title"><span class="slash">/</span>resume</h1>
+    <div class="page-sub">{{ r.tagline }}</div>
+  </div>
+  {% if r.pdf != "" %}<a class="pill" href="{{ r.pdf }}">download pdf ↓</a>{% endif %}
+</header>
+<div class="resume">
+  <section class="rsec"><h2>summary</h2><div class="rsec-body"><p>{{ r.summary }}</p></div></section>
+  <section class="rsec"><h2>experience</h2><div class="rsec-body">{% for x in r.experience %}{% include site/role.html r=x %}{% endfor %}</div></section>
+  <section class="rsec"><h2>education</h2><div class="rsec-body">{% for x in r.education %}{% include site/role.html r=x %}{% endfor %}</div></section>
+  <section class="rsec"><h2>publications</h2><div class="rsec-body">{% for p in r.publications %}<p>{{ p }}</p>{% endfor %}</div></section>
+  <section class="rsec"><h2>skills</h2><div class="rsec-body">
+    <details class="skills">
+      <summary><span>{% for s in r.skills %}{{ s.name }}{% unless forloop.last %} · {% endunless %}{% endfor %}</span><span class="more">show all</span></summary>
+      <dl>{% for s in r.skills %}<dt>{{ s.name }}</dt><dd>{{ s.items }}</dd>{% endfor %}</dl>
+    </details>
+  </div></section>
+</div>
