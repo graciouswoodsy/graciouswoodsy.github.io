@@ -158,3 +158,35 @@ div.row:hover { opacity: 1; }
 }
 @media (max-width: 520px) { .socials { display: none; } }
 
+
+/* print: résumé PDF (scripts/build_resume_pdf.js prints /resume/ with these rules) */
+.print-only { display: none; }
+@media print {
+  @page { size: letter; margin: 0.45in 0.55in; }
+  html, body { background: #fff; color: #1d1d1d; font-size: 9pt; }
+  #traces, .sidebar, .pill { display: none !important; }
+  .shell { display: block; min-height: 0; }
+  .main { padding: 0; gap: 6px; }
+  .print-only { display: block; }
+  .print-name { font-size: 18pt; font-weight: 500; text-transform: none; letter-spacing: -0.01em; }
+  .print-contact { font: 8.5pt var(--mono); color: #555; text-transform: none; margin-top: 2px; }
+  .resume-head { display: block; }
+  .page-title { display: none; }
+  .page-sub { margin: 0; font-size: 9pt; color: #c25e14; }
+  .resume { max-width: none; }
+  .rsec { grid-template-columns: 92px minmax(0, 1fr); column-gap: 14px; padding: 6px 0; border-top: 1px solid #cfd8e6; }
+  .rsec > h2 { font-size: 8.5pt; color: #2f6db3; padding-top: 1px; }
+  .rsec-body { gap: 6px; }
+  .rsec-body p, .role ul, .skills dl, .skills dd { font-size: 8.8pt; line-height: 1.35; color: #1d1d1d; }
+  .role-title { font-size: 9.8pt; }
+  .role-org, .role-dates, .role .note { color: #555; }
+  .role-head { flex-direction: row; gap: 12px; }
+  .role-dates { font-size: 8pt; }
+  .role ul { margin-top: 2px; padding-left: 14px; }
+  .role li { margin-bottom: 1px; }
+  .role .note { font-size: 8.3pt; margin-top: 2px; }
+  .skills summary { display: none; }
+  .skills dl { grid-template-columns: 100px minmax(0, 1fr); gap: 1px 12px; margin: 0; }
+  .skills dt { color: #1d1d1d; }
+  a { color: inherit; }
+}

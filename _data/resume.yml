@@ -1,6 +1,6 @@
 # Web résumé content (from Grace's Nov 2026 résumé draft). Edit here, not in resume/index.html.
 tagline: neurotechnologist · phd, applied physics, stanford
-pdf: ""   # set to a path like /assets/grace-woods-resume.pdf to show the download button
+pdf: /assets/resume.pdf   # printed from this page by scripts/build_resume_pdf.js; set "" to hide the button
 summary: >-
   Technical leader and multidisciplinary engineer who builds complex systems end to end, setting technical
   direction and doing the hands-on work. I take deep technical problems from first principles through

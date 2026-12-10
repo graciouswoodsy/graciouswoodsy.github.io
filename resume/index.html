@@ -9,12 +9,16 @@ redirect_from:
 traces: faint
 ---
 {% assign r = site.data.resume %}
+<div class="print-only print-head">
+  <div class="print-name">Grace Woods</div>
+  <div class="print-contact">SF Bay Area · {{ site.data.links.email | remove: "mailto:" }} · {{ site.data.links.linkedin | remove: "https://www." }} · graceannwoods.com</div>
+</div>
 <header class="resume-head">
   <div>
     <h1 class="page-title"><span class="slash">/</span>resume</h1>
     <div class="page-sub">{{ r.tagline }}</div>
   </div>
-  {% if r.pdf != "" %}<a class="pill" href="{{ r.pdf }}">download pdf ↓</a>{% endif %}
+  {% if r.pdf != "" %}<a class="pill" href="{{ r.pdf | relative_url }}" download>download pdf ↓</a>{% endif %}
 </header>
 <div class="resume">
   <section class="rsec"><h2>summary</h2><div class="rsec-body"><p>{{ r.summary }}</p></div></section>
