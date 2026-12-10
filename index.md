@@ -1,6 +1,6 @@
 ---
 layout: site
-title: home
+title: Grace Woods
 nav: home
 ---
 <header class="hero">
