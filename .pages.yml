@@ -1,0 +1,45 @@
+# Pages CMS config: https://pagescms.org/docs/configuration/
+# Sign in at https://app.pagescms.org with GitHub and open this repo.
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: posts
+    label: Writing
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, tags]
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: layout
+        type: string
+        hidden: true
+        default: default
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: tags
+        label: Tags
+        type: select
+        list: true
+        options:
+          values: [work, life]
+      - name: published
+        label: Published
+        description: Turn off to keep this as a draft.
+        type: boolean
+        default: true
+      - name: body
+        label: Post
+        type: rich-text
