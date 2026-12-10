@@ -1,0 +1,5 @@
+<div class="role">
+  <div class="role-head"><span class="role-title">{{ include.r.title }}<span class="role-org"> · {{ include.r.org }}</span></span><span class="role-dates">{{ include.r.dates }}</span></div>
+  {% if include.r.bullets %}<ul>{% for b in include.r.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+  {% if include.r.note %}<div class="note">{{ include.r.note }}</div>{% endif %}
+</div>

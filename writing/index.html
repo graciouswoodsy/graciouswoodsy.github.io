@@ -1,0 +1,18 @@
+---
+layout: site
+title: writing
+nav: writing
+permalink: /writing/
+---
+<header>
+  <h1 class="page-title"><span class="slash">/</span>writing</h1>
+  <div class="page-sub">notes, talks, and the occasional trip report</div>
+</header>
+{% include site/filters.html %}
+<div class="rows">
+  {% for post in site.posts %}
+    {% assign d = post.date | date: "%Y.%m.%d" %}
+    {% assign desc = post.description | default: post.excerpt | strip_html | truncatewords: 20 %}
+    {% include site/item-row.html url=post.url title=post.title desc=desc tags=post.tags date=d %}
+  {% endfor %}
+</div>

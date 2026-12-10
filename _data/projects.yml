@@ -1,0 +1,15 @@
+# Projects index and home preview, newest first.
+# tags: work and/or life. url: leave out if there is no page yet.
+- title: recovery corner
+  desc: a knee surgery diary, written in two moods
+  tags: [life]
+  date: "2026"
+  url: /recovery/
+- title: this website
+  desc: building graceannwoods.com with claude, from a blank repo to the traces
+  tags: [work, life]
+  date: "2026"
+- title: gettothepoi.nt
+  desc: explain-like-i'm-five summaries of the topics you love
+  tags: [life]
+  date: idea

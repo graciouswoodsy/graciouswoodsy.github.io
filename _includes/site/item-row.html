@@ -1,0 +1,5 @@
+{% if include.url %}<a class="row" href="{{ include.url }}" data-tags="{{ include.tags | join: ' ' }}">{% else %}<div class="row" data-tags="{{ include.tags | join: ' ' }}">{% endif %}
+  <span class="row-title">{{ include.title }}</span>
+  <span class="row-meta">{% for t in include.tags %}<span class="tag tag-{{ t }}">{{ t }}</span>{% endfor %}<span class="row-date">{{ include.date }}</span></span>
+  {% if include.desc %}<span class="row-desc">{{ include.desc }}</span>{% endif %}
+{% if include.url %}</a>{% else %}</div>{% endif %}
