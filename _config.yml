@@ -27,3 +27,5 @@ exclude:
   - RECOVERY_EDITING.md
   - CLAUDE.md
   - scripts
+  - vendor
+  - .bundle
