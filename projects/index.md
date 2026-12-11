@@ -1,6 +1,7 @@
 ---
 layout: site
 title: projects
+description: "Projects by Grace Woods, for work and for fun, tagged work or life."
 nav: projects
 permalink: /projects/
 ---

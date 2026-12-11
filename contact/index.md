@@ -1,6 +1,7 @@
 ---
 layout: site
 title: contact
+description: "How to reach Grace Woods: LinkedIn, Twitter, GitHub, or email, for projects, working together, or something she wrote."
 nav: contact
 permalink: /contact/
 ---

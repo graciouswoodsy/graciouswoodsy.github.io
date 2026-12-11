@@ -1,6 +1,7 @@
 ---
 layout: site
 title: about
+description: "About Grace Woods, a neuroengineer and applied physicist who builds technology that connects to the brain, and a human outside of work."
 nav: about
 permalink: /about/
 ---
