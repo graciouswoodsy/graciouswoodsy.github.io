@@ -1,0 +1,35 @@
+{%- comment -%}
+  schema.org Person for the home page, so search engines tie this site to Grace.
+  Sits beside jekyll-seo-tag's WebSite block; @id lets other pages reference it.
+  Profile links come from _data/links.yml (empty values and email are skipped).
+{%- endcomment -%}
+{%- assign same_as = "" | split: "" -%}
+{%- assign keys = "linkedin,github,twitter" | split: "," -%}
+{%- for key in keys -%}
+  {%- assign link = site.data.links[key] -%}
+  {%- if link and link != "" -%}{%- assign same_as = same_as | push: link -%}{%- endif -%}
+{%- endfor -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "{{ '/#person' | absolute_url }}",
+  "name": "Grace Woods",
+  "url": "{{ '/' | absolute_url }}",
+  "jobTitle": "Neuroengineer",
+  "description": "Neuroengineer and applied physicist (PhD, Stanford) in the San Francisco Bay Area.",
+  "knowsAbout": ["Neuroengineering", "Neurotechnology", "Applied physics", "Hardware engineering"],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Stanford University", "sameAs": "https://www.stanford.edu" },
+    { "@type": "CollegeOrUniversity", "name": "University of California, Santa Cruz", "sameAs": "https://www.ucsc.edu" }
+  ],
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "degree",
+    "name": "PhD, Applied Physics",
+    "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Stanford University" }
+  },
+  "homeLocation": { "@type": "Place", "name": "San Francisco Bay Area, California" },
+  "sameAs": {{ same_as | jsonify }}
+}
+</script>

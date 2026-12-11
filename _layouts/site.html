@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.url != "/" %}{{ page.title | downcase }} · {% endif %}grace woods</title>
+  <title>{% if page.head_title %}{{ page.head_title | escape }}{% else %}{% if page.title and page.url != "/" %}{{ page.title | downcase }} · {% endif %}grace woods{% endif %}</title>
   {% seo title=false %}
+  {% if page.url == "/" %}{% include site/person-jsonld.html %}{% endif %}
   <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
