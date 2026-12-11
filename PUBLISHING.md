@@ -1,4 +1,10 @@
-# Publishing a post
+# Publishing
+
+## Updating projects
+
+In Pages CMS, open **Projects**, add or edit an entry, and save. Order in the list is the order on the site (newest first).
+
+## Publishing a post
 
 1. Open https://app.pagescms.org, sign in with GitHub, pick this repo, then **Writing → Add an entry**.
 2. Fill in every required field:

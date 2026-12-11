@@ -51,3 +51,33 @@ content:
       - name: body
         label: Post
         type: rich-text
+
+  - name: projects
+    label: Projects
+    type: file
+    path: _data/projects.yml
+    description: Shown on /projects/ and the home page, newest first.
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: desc
+        label: One-line description
+        type: string
+        required: true
+      - name: tags
+        label: Tags
+        type: select
+        list: true
+        options:
+          values: [work, life]
+      - name: date
+        label: Date
+        description: A year like 2026, or "idea".
+        type: string
+      - name: url
+        label: Link
+        description: Leave empty if the project has no page yet.
+        type: string
