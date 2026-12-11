@@ -20,5 +20,7 @@ jobs:
           bundler-cache: true
       - name: Validate recovery content
         run: ruby scripts/validate_recovery.rb
+      - name: Check page titles and descriptions
+        run: ruby scripts/check_page_meta.rb
       - name: Build Jekyll site
         run: bundle exec jekyll build --trace
