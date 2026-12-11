@@ -9,4 +9,4 @@
 4. Save. The site rebuilds in a minute or two; check the post at graceannwoods.com/writing/.
 5. Search Console (optional, speeds up Google): open https://search.google.com/search-console, paste the post URL into the **URL inspection** bar at the top, then click **Request indexing**. Google finds new posts through the sitemap anyway, usually within days.
 
-One-time setup: verify graceannwoods.com in Search Console and submit `https://graceannwoods.com/sitemap.xml` under **Sitemaps**.
+If you haven't yet, submit `https://graceannwoods.com/sitemap.xml` once under **Sitemaps** in Search Console.
