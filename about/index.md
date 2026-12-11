@@ -1,6 +1,8 @@
 ---
 layout: site
 title: about
+head_title: "about grace woods · neuroengineer & applied physicist"
+description: "About Grace Woods: neuroengineer and applied physicist (PhD, Stanford) in the San Francisco Bay Area, developing technology that connects to the brain."
 nav: about
 permalink: /about/
 ---
