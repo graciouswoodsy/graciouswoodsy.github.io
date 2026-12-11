@@ -1,0 +1,83 @@
+# Pages CMS config: https://pagescms.org/docs/configuration/
+# Sign in at https://app.pagescms.org with GitHub and open this repo.
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: posts
+    label: Writing
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, tags]
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: layout
+        type: string
+        hidden: true
+        default: post
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Summary
+        description: One or two sentences (about 150 characters). Shown in Google results and link previews.
+        type: text
+        required: true
+        pattern:
+          regex: "^[\\s\\S]{50,160}$"
+          message: Aim for 50 to 160 characters.
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: tags
+        label: Tags
+        type: select
+        list: true
+        options:
+          values: [work, life]
+      - name: published
+        label: Published
+        description: Turn off to keep this as a draft.
+        type: boolean
+        default: true
+      - name: body
+        label: Post
+        type: rich-text
+
+  - name: projects
+    label: Projects
+    type: file
+    path: _data/projects.yml
+    description: Shown on /projects/ and the home page, newest first.
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: desc
+        label: One-line description
+        type: string
+        required: true
+      - name: tags
+        label: Tags
+        type: select
+        list: true
+        options:
+          values: [work, life]
+      - name: date
+        label: Date
+        description: A year like 2026, or "idea".
+        type: string
+      - name: url
+        label: Link
+        description: Leave empty if the project has no page yet.
+        type: string
