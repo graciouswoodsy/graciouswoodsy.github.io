@@ -2,7 +2,7 @@ title: Grace Woods
 description: A human that likes building things and helping people
 lang: en_US
 
-# Link previews (jekyll-seo-tag). Share image is a placeholder.
+# Link previews (jekyll-seo-tag). Share image: assets/images/share.png (1200x630).
 twitter:
   username: graciouswoodsy
 social:
@@ -15,7 +15,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/images/share-default.png
+      image: /assets/images/share.png
 baseurl: ""
 url: "https://graceannwoods.com"
 
