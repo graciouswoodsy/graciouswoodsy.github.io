@@ -20,11 +20,19 @@ content:
       - name: layout
         type: string
         hidden: true
-        default: default
+        default: post
       - name: title
         label: Title
         type: string
         required: true
+      - name: description
+        label: Summary
+        description: One or two sentences (about 150 characters). Shown in Google results and link previews.
+        type: text
+        required: true
+        pattern:
+          regex: "^[\\s\\S]{50,160}$"
+          message: Aim for 50 to 160 characters.
       - name: date
         label: Date
         type: date
