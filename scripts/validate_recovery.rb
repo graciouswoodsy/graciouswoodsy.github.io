@@ -41,6 +41,16 @@ unless formspree_id.is_a?(String) && !formspree_id.strip.empty?
   errors << "settings.formspree_id must be a non-empty string"
 end
 
+surgery_date = content.dig("settings", "surgery_date")
+unless surgery_date.is_a?(String) && surgery_date.match?(/\A\d{4}-\d{2}-\d{2}\z/)
+  errors << "settings.surgery_date must be a YYYY-MM-DD string"
+end
+
+status = content.dig("header", "status") || {}
+%w[healing hate].each do |mood|
+  errors << "header.status.#{mood} must contain {day}" unless status[mood].to_s.include?("{day}")
+end
+
 if errors.empty?
   puts "Recovery content is valid."
   warn "Warning: Formspree is still using YOUR_FORM_ID; note submission will not work yet." if formspree_id == "YOUR_FORM_ID"

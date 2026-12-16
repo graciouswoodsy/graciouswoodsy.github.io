@@ -5,6 +5,11 @@ redirect_from:
   - /recovery/
 ---
 {% assign c = site.data.recovery %}
+{% assign surgery_s = c.settings.surgery_date | date: "%s" | plus: 0 %}
+{% assign build_s = site.time | date: "%Y-%m-%d" | date: "%s" | plus: 0 %}
+{% assign day_n = build_s | minus: surgery_s | divided_by: 86400 | plus: 1 %}
+{% assign day_token = "{" | append: "day" | append: "}" %}
+{% capture day_html %}<span class="day-count">{{ day_n }}</span>{% endcapture %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -27,7 +32,7 @@ redirect_from:
     <div class="banner-inner">
       <div class="banner-right">
         <div class="headline">
-          <p class="sw-top">{% include recovery/mood.html pair=c.header.status %}</p>
+          <p class="sw-top"><span class="mood-s">{{ c.header.status.healing | replace: day_token, day_html }}</span><span class="mood-r">{{ c.header.status.hate | replace: day_token, day_html }}</span></p>
           <h1 class="sw-big">{% include recovery/mood.html pair=c.header.headline %}</h1>
           <p class="sw-meta">{% include recovery/mood.html pair=c.header.updated %}</p>
         </div>
@@ -217,6 +222,13 @@ redirect_from:
   </footer>
 
   <script>
+    (() => {
+      const [y, m, d] = {{ c.settings.surgery_date | jsonify }}.split('-').map(Number);
+      const now = new Date();
+      const days = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(y, m - 1, d)) / 86400000) + 1;
+      if (days > 0) document.querySelectorAll('.day-count').forEach((el) => { el.textContent = days; });
+    })();
+
     const moodBtn = document.getElementById('moodToggle');
     const drips = document.getElementById('drips');
 

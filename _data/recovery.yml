@@ -4,6 +4,9 @@
 settings:
   formspree_id: "mrenkbvg"
   asset_version: "1"
+  # Day 1 = surgery day. The header's {day} placeholder counts up from here,
+  # recomputed in the visitor's browser so it stays current between builds.
+  surgery_date: "2026-07-17"
 
 site:
   name:
@@ -18,8 +21,8 @@ site:
 
 header:
   status:
-    healing: "Grace · Day 13 · Healing"
-    hate: "Grace · Day 13 · Hostile"
+    healing: "Grace · Day {day} · Healing"
+    hate: "Grace · Day {day} · Hostile"
   headline:
     healing: "Slightly encouraged, thoroughly confused"
     hate: "Encouraged against my better judgment"
