@@ -26,20 +26,15 @@ def walk_pairs(value, path, errors)
   end
 end
 
-%w[settings site header navigation home updates story journal help note footer].each do |key|
+%w[settings site header navigation home updates story journal help footer].each do |key|
   errors << "missing top-level key: #{key}" unless content.key?(key)
 end
 
 walk_pairs(content, "", errors)
 
-expected_tabs = %w[home updates story journal help note]
+expected_tabs = %w[home updates story journal help]
 actual_tabs = Array(content["navigation"]).map { |item| item["id"] }
 errors << "navigation IDs must be exactly: #{expected_tabs.join(', ')}" unless actual_tabs == expected_tabs
-
-formspree_id = content.dig("settings", "formspree_id")
-unless formspree_id.is_a?(String) && !formspree_id.strip.empty?
-  errors << "settings.formspree_id must be a non-empty string"
-end
 
 surgery_date = content.dig("settings", "surgery_date")
 unless surgery_date.is_a?(String) && surgery_date.match?(/\A\d{4}-\d{2}-\d{2}\z/)
@@ -53,7 +48,6 @@ end
 
 if errors.empty?
   puts "Recovery content is valid."
-  warn "Warning: Formspree is still using YOUR_FORM_ID; note submission will not work yet." if formspree_id == "YOUR_FORM_ID"
 else
   warn "Recovery content has #{errors.length} error#{errors.length == 1 ? '' : 's'}:"
   errors.each { |error| warn "- #{error}" }

@@ -2,7 +2,6 @@
 # Every healing/hate pair reserves the same space, so changing modes does not move the layout.
 
 settings:
-  formspree_id: "mrenkbvg"
   asset_version: "1"
   # Day 1 = surgery day. The header's {day} placeholder counts up from here,
   # recomputed in the visitor's browser so it stays current between builds.
@@ -41,27 +40,24 @@ navigation:
     label: Journal
   - id: help
     label: How to Help
-  - id: note
-    label: Leave a Note
 
 home:
   contact:
     eyebrow:
-      healing: "Messages"
-      hate: "Complaints department"
+      healing: "Status"
+      hate: "Case status"
     title:
-      healing: "Say hi"
-      hate: "Say something useful"
+      healing: "Archived"
+      hate: "Closed"
     text:
       healing: >-
-        This page is archived, but notes still come straight to me. If you found
-        it useful or you're going through something similar, I'd love to hear it.
+        I kept this page while recovering from knee surgery in 2026. The knee is
+        functional now, so the page is archived and no longer updated. Everything
+        here is accurate as of December 16, 2026.
       hate: >-
-        This page is archived. The complaints window remains open. Short, useful
-        messages may be tolerated.
-    link:
-      healing: "leave me a note →"
-      hate: "submit remarks →"
+        This file was maintained under duress during the 2026 knee proceedings.
+        It is closed as of December 16, 2026. No further updates will be issued.
+        The knee remains on probation.
   log:
     eyebrow:
       healing: "Recovery log"
@@ -247,16 +243,16 @@ story:
         hate: "Recurrent patellar dislocation. 2023 (climbing) and May 2026 (dancing). Partial MPFL tear. Repeat offender."
     - label: "The surgery"
       text:
-        healing: "July 17, 2026: an arthroscopic look inside the knee, plus a cartilage biopsy toward a possible future MACI cartilage repair."
-        hate: "July 17, 2026. Arthroscopic investigation and cartilage biopsy, filed toward a possible future MACI procedure."
+        healing: "July 17, 2026: an arthroscopic look inside the knee, plus a cartilage biopsy toward a possible future MACI cartilage repair. The cells are cultured and banked in a lab for at least three years, so the option stays open."
+        hate: "July 17, 2026. Arthroscopic investigation and cartilage biopsy, filed toward a possible future MACI procedure. Cells held in a lab for at least three years, pending further sentencing."
     - label: "What they found"
       text:
         healing: "Full-thickness cartilage loss on one region of the patella, a loose fragment floating in the joint, and an MPFL that's still partly damaged. Everything else looked healthy."
         hate: "Full-thickness cartilage loss on the patella, one loose fragment loitering in the joint, MPFL still compromised. The rest of the knee: annoyingly fine."
     - label: "Recovery so far"
       text:
-        healing: "PT from August 14. Further options discussed: MACI or OATS cartilage repair, lateral lengthening, MPFL reconstruction, TTO. As of December 2026 the knee is functional and I'm running and climbing, still managing pain from the cartilage lesion."
-        hate: "PT from August 14. Further procedures on the menu: MACI or OATS, lateral lengthening, MPFL reconstruction, TTO. As of December 2026: functional, running, climbing, cartilage still filing grievances."
+        healing: "PT from August 14. Further options discussed: MACI or OATS cartilage repair, lateral lengthening, MPFL reconstruction, TTO. No further surgery decided. As of December 2026 the knee is functional and I'm running and climbing, still managing pain from the cartilage lesion."
+        hate: "PT from August 14. Further procedures on the menu: MACI or OATS, lateral lengthening, MPFL reconstruction, TTO. No further procedure scheduled. As of December 2026: functional, running, climbing, cartilage still filing grievances."
   feelings_title:
     healing: "How it happened"
     hate: "Statement of events"
@@ -356,32 +352,10 @@ help:
           text:
             healing: >-
               Some days the right move is to leave me be, and that's genuinely okay.
-              Absence isn't rejection, and a note here is always welcome.
+              Absence isn't rejection.
             hate: >-
               Some days, absence is the highest form of assistance. It will not
-              offend me. Leave a note if you must.
-
-note:
-  title:
-    healing: "Leave me a note"
-    hate: "Address your remarks"
-  introduction:
-    healing: "The page is archived, but notes still reach me. Say hi or let me know you stopped by."
-    hate: "Archived, not closed. Compliments, useful information, and silence are all acceptable."
-  submit:
-    healing: "Send my note"
-    hate: "Transmit"
-  success:
-    healing: "Got it, thank you for checking in."
-    hate: "Filed."
-  aside_title:
-    healing: "A little note back"
-    hate: "Conditions of entry"
-  aside:
-    - healing: "I read every message, even if I can't reply right away. No message is too small."
-      hate: "Messages are screened for value. A reply is neither promised nor implied."
-    - healing: "Your note comes straight to me privately; no one else visiting the site can see it."
-      hate: "Your note is private. Keep it that way."
+              offend me.
 
 footer:
   healing: "Made with a little rest and a lot of care · Archived December 2026, no longer updated."
