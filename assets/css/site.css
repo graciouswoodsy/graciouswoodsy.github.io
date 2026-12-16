@@ -162,6 +162,9 @@ dl.skills { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 10p
 @media print {
   @page { size: letter; margin: 0.45in 0.55in; }
   html, body { background: #fff; color: #1d1d1d; font-size: 9pt; }
+  body, body * { font-family: Arial, Helvetica, 'Liberation Sans', sans-serif !important; letter-spacing: normal !important; }
+  .rsec > h2 { text-transform: capitalize; font-weight: 700; }
+  .print-name { font-weight: 700; }
   #traces, .sidebar, .pill, .resume-contact { display: none !important; }
   .shell { display: block; min-height: 0; }
   .main { padding: 0; gap: 6px; }
