@@ -1,6 +1,7 @@
 # Web résumé content (from Grace's Nov 2026 résumé draft). Edit here, not in resume/index.html.
 tagline: neurotechnologist · phd, applied physics, stanford
-pdf: ""   # set to a path like /assets/grace-woods-resume.pdf to show the download button
+headline: Technical Leader · Cross-Functional Integration · R&D to Production
+pdf: /assets/resume.pdf   # printed from this page by scripts/build_resume_pdf.js; set "" to hide the button
 summary: >-
   Technical leader and multidisciplinary engineer who builds complex systems end to end, setting technical
   direction and doing the hands-on work. I take deep technical problems from first principles through
@@ -11,7 +12,7 @@ summary: >-
 experience:
   - title: Senior Process Engineer
     org: Precision Neuroscience
-    dates: Jul 2025 – present
+    dates: Jul 2025 – Dec 2026
     bullets:
       - Owned a de-risking program for next-generation neurotechnology. Traced a program risk to a source outside the path under investigation, scoped a full process-stack redevelopment, and led planning, resourcing, and execution of the approved plan.
       - Sourced critical material from an external vendor and owned it through validation, receiving, and integration into the in-house process.
