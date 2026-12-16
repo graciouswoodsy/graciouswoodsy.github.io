@@ -5,12 +5,17 @@ redirect_from:
   - /recovery/
 ---
 {% assign c = site.data.recovery %}
+{% assign surgery_s = c.settings.surgery_date | date: "%s" | plus: 0 %}
+{% assign build_s = site.time | date: "%Y-%m-%d" | date: "%s" | plus: 0 %}
+{% assign day_n = build_s | minus: surgery_s | divided_by: 86400 | plus: 1 %}
+{% assign day_token = "{" | append: "day" | append: "}" %}
+{% capture day_html %}<span class="day-count">{{ day_n }}</span>{% endcapture %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Grace's recovery updates, schedule, and notes.">
+  <meta name="description" content="Archived: Grace's knee surgery recovery log, July to December 2026.">
   <title>{{ c.site.browser_title.healing }}</title>
   <link rel="stylesheet" href="{{ '/assets/css/recovery.css' | relative_url }}?v={{ c.settings.asset_version }}">
 </head>
@@ -27,7 +32,7 @@ redirect_from:
     <div class="banner-inner">
       <div class="banner-right">
         <div class="headline">
-          <p class="sw-top">{% include recovery/mood.html pair=c.header.status %}</p>
+          <p class="sw-top"><span class="mood-s">{{ c.header.status.healing | replace: day_token, day_html }}</span><span class="mood-r">{{ c.header.status.hate | replace: day_token, day_html }}</span></p>
           <h1 class="sw-big">{% include recovery/mood.html pair=c.header.headline %}</h1>
           <p class="sw-meta">{% include recovery/mood.html pair=c.header.updated %}</p>
         </div>
@@ -49,7 +54,6 @@ redirect_from:
           <p class="eyebrow">{% include recovery/mood.html pair=c.home.contact.eyebrow %}</p>
           <h2 id="home-contact-title">{% include recovery/mood.html pair=c.home.contact.title %}</h2>
           <p class="note-copy">{% include recovery/mood.html pair=c.home.contact.text %}</p>
-          <a href="#note" class="cta" data-goto="note">{% include recovery/mood.html pair=c.home.contact.link %}</a>
         </section>
 
         <section class="home-log" aria-labelledby="home-log-title">
@@ -148,38 +152,6 @@ redirect_from:
       </div>
     </section>
 
-    <!-- LEAVE A NOTE -->
-    <section class="panel" id="note" role="tabpanel" aria-labelledby="tab-note" hidden>
-      <h2>{% include recovery/mood.html pair=c.note.title %}</h2>
-      <p class="sub">{% include recovery/mood.html pair=c.note.introduction %}</p>
-      <div class="cols col-narrow">
-        <div class="content-block">
-          <form id="noteForm" action="https://formspree.io/f/{{ c.settings.formspree_id }}" method="POST">
-            <label for="name">Your name</label>
-            <input type="text" id="name" name="name" required>
-
-            <label for="email">Your email <span class="optional">(optional)</span></label>
-            <input type="email" id="email" name="email">
-
-            <label for="message">Your note</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-
-            <button type="submit">{% include recovery/mood.html pair=c.note.submit %}</button>
-          </form>
-          <div class="thanks" id="thanks" role="status" aria-live="polite">
-            <p>{% include recovery/mood.html pair=c.note.success %}</p>
-          </div>
-        </div>
-        <div class="content-block">
-          <h3>{% include recovery/mood.html pair=c.note.aside_title %}</h3>
-          <div class="aside-note">
-            {% for paragraph in c.note.aside %}
-            <p>{% include recovery/mood.html pair=paragraph %}</p>
-            {% endfor %}
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <div class="walking-cat" id="walkingCat" aria-hidden="true">
@@ -217,6 +189,13 @@ redirect_from:
   </footer>
 
   <script>
+    (() => {
+      const [y, m, d] = {{ c.settings.surgery_date | jsonify }}.split('-').map(Number);
+      const now = new Date();
+      const days = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(y, m - 1, d)) / 86400000) + 1;
+      if (days > 0) document.querySelectorAll('.day-count').forEach((el) => { el.textContent = days; });
+    })();
+
     const moodBtn = document.getElementById('moodToggle');
     const drips = document.getElementById('drips');
 
@@ -305,36 +284,6 @@ redirect_from:
     window.addEventListener('hashchange', () => {
       const id = location.hash.slice(1);
       if (document.getElementById(id)?.classList.contains('panel')) show(id, false);
-    });
-
-    const form = document.getElementById('noteForm');
-    const thanks = document.getElementById('thanks');
-
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      const button = form.querySelector('button');
-      const label = button.innerHTML;
-      button.disabled = true;
-      button.textContent = 'Sending...';
-
-      try {
-        const response = await fetch(form.action, {
-          method: 'POST',
-          body: new FormData(form),
-          headers: { Accept: 'application/json' }
-        });
-
-        if (response.ok) {
-          form.style.display = 'none';
-          thanks.style.display = 'block';
-        } else {
-          button.disabled = false;
-          button.innerHTML = label;
-        }
-      } catch (error) {
-        button.disabled = false;
-        button.innerHTML = label;
-      }
     });
 
     const walkingCat = document.getElementById('walkingCat');
