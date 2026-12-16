@@ -43,6 +43,7 @@ a:hover { opacity: 0.75; }
 .page-title { margin: 0; font-size: 48px; font-weight: 500; line-height: 1; letter-spacing: -0.03em; }
 .page-title .slash { color: var(--slash); }
 .page-sub { font-family: var(--mono); font-size: 14px; color: var(--sub); margin-top: 14px; }
+.resume-headline { font-size: 17px; color: var(--text); text-transform: none; margin-top: 10px; }
 .resume-contact { font-family: var(--mono); font-size: 13px; color: var(--sub); margin-top: 8px; }
 .resume-contact a { color: var(--slash); }
 
@@ -170,6 +171,7 @@ dl.skills { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 10p
   .resume-head { display: block; }
   .page-title { display: none; }
   .page-sub { margin: 0; font-size: 9pt; color: #c25e14; }
+  .resume-headline { font-size: 10pt; color: #1d1d1d; margin-top: 2px; }
   .resume { max-width: none; }
   .rsec { grid-template-columns: 92px minmax(0, 1fr); column-gap: 14px; padding: 6px 0; border-top: 1px solid #cfd8e6; }
   .rsec > h2 { font-size: 8.5pt; color: #2f6db3; padding-top: 1px; }

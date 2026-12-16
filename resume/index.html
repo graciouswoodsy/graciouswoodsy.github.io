@@ -17,6 +17,7 @@ traces: faint
   <div>
     <h1 class="page-title"><span class="slash">/</span>resume</h1>
     <div class="page-sub">{{ r.tagline }}</div>
+    {% if r.headline %}<div class="resume-headline">{{ r.headline }}</div>{% endif %}
     <div class="resume-contact"><a href="{{ site.data.links.email }}">{{ site.data.links.email | remove: "mailto:" }}</a> · <a href="{{ site.data.links.linkedin }}">linkedin</a></div>
   </div>
   {% if r.pdf != "" %}<a class="pill" href="{{ r.pdf | relative_url }}" download>download pdf ↓</a>{% endif %}
