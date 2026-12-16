@@ -39,4 +39,4 @@ ruby scripts/check_page_meta.rb
 bundle exec jekyll build --trace
 ```
 
-Formspree remains intentionally unconfigured until `settings.formspree_id` is replaced in `_data/recovery.yml`.
+The page is archived (Dec 2026): the note form was removed, and the header day counter derives from `settings.surgery_date`.
