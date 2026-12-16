@@ -13,8 +13,8 @@ site:
     healing: "Grace's Recovery Corner"
     hate: "Grace's Complaint Department"
   note:
-    healing: "personal recovery page · last revised July 29, 2026"
-    hate: "unauthorized repository for orthopedic contempt"
+    healing: "personal recovery page · archived December 16, 2026"
+    hate: "unauthorized repository for orthopedic contempt · sealed"
   browser_title:
     healing: "Grace's Recovery Corner"
     hate: "Grace's Complaint Department"
@@ -24,11 +24,11 @@ header:
     healing: "Grace · Day {day} · Healing"
     hate: "Grace · Day {day} · Hostile"
   headline:
-    healing: "Slightly encouraged, thoroughly confused"
-    hate: "Encouraged against my better judgment"
+    healing: "Functional, running, still no pistol squat"
+    hate: "Operational. Not forgiven."
   updated:
-    healing: "Updated July 29 · sutures out, PT started, still swollen but walking"
-    hate: "Updated July 29 · sutures out, knee now leaking, walking under duress"
+    healing: "Last updated December 16, 2026 · archived, no longer maintained · running and climbing again"
+    hate: "Last updated December 16, 2026 · archived, no further updates · knee operational under protest"
 
 navigation:
   - id: home
@@ -54,11 +54,11 @@ home:
       hate: "Say something useful"
     text:
       healing: >-
-        Thinking of me? Drop a quick note. No reply expected; it comes straight
-        to me. It's the easiest way to reach me right now.
+        This page is archived, but notes still come straight to me. If you found
+        it useful or you're going through something similar, I'd love to hear it.
       hate: >-
-        If you are here to ask how recovery is going, read the page again.
-        Short, useful messages may be tolerated.
+        This page is archived. The complaints window remains open. Short, useful
+        messages may be tolerated.
     link:
       healing: "leave me a note →"
       hate: "submit remarks →"
@@ -67,51 +67,60 @@ home:
       healing: "Recovery log"
       hate: "Evidence locker"
     title:
-      healing: "Now and next"
+      healing: "Then and now"
       hate: "Terms of surrender"
     upcoming_title:
-      healing: "Coming up (penciled in)"
-      hate: "Scheduled indignities (provisional)"
+      healing: "Milestones"
+      hate: "Conditions of release"
     upcoming:
-      - date: "Jul 22"
+      - date: "Jul 20"
+        text:
+          healing: "Hobbling around, no crutches needed"
+          hate: "Mobile, technically. The gait was a crime."
+      - date: "Aug 14"
         text:
           healing: "First PT session"
           hate: "First PT session. A stranger bends the evidence."
-      - date: "Early Aug"
+      - date: "Early Sep"
         text:
-          healing: "Hopefully off crutches"
-          hate: "These cursed sticks leave my sight."
-      - date: "Sep"
+          healing: "Cleared to climb"
+          hate: "Wall privileges restored."
+      - date: "Early Nov"
         text:
-          healing: "Walking normally again"
-          hate: "The leg resumes its basic contractual duties."
+          healing: "Cleared to run"
+          hate: "Running privileges restored. Lungs not consulted."
+      - date: "TBD"
+        text:
+          healing: "Walking normally (define normal)"
+          hate: "Walking normally. Definition under appeal."
+      - date: "Not yet"
+        text:
+          healing: "Pistol squat"
+          hate: "Pistol squat. Still pending. Still mocking me."
     latest_title:
       healing: "Latest"
       hate: "Fresh charges"
     latest:
-      - date: "July 29"
+      - date: "December 16"
         text:
           healing: >-
-            Started PT today. Told my PT the exit goal is a pistol squat (aiming
-            high). Sutures out yesterday, still swollen, but walking with no
-            crutches or brace. Slightly encouraged, thoroughly confused.
+            The knee is functional. Running again, climbing again, no pistol
+            squat yet. Still managing some pain. This page is now archived.
           hate: >-
-            PT began. Exit criterion filed: one pistol squat. Sutures out, knee
-            leaking, still walking under protest.
-      - date: "July 19"
+            Knee functional. Running. Climbing. No pistol squat. Pain persists.
+            The record is now closed.
+      - date: "September"
         text:
           healing: >-
-            Home and set up on the couch with approximately nine pillows. Pain
-            is manageable, mostly just tired.
+            Cleared to climb and got back on the wall fast. Surgeon check-in on
+            the 9th for ongoing pain from the cartilage lesion.
           hate: >-
-            Nine pillows. One screaming machine. No dignity. The ceiling and I
-            despise each other.
-      - date: "July 17"
+            Climbing reauthorized. Surgeon review on the 9th. The cartilage
+            lesion continues to file grievances.
+      - date: "August 14"
         text:
-          healing: "Surgery went well, no complications. Groggy but grateful."
-          hate: >-
-            The knee was opened, corrected, and placed on probation. It remains
-            ungrateful.
+          healing: "Started PT. Exit goal: a pistol squat. Aiming high."
+          hate: "PT began. Exit criterion filed: one pistol squat."
     all_updates_link:
       healing: "see all updates →"
       hate: "review all offenses →"
@@ -122,44 +131,96 @@ updates:
     hate: "Complaint log"
   introduction:
     healing: >-
-      Newest first. The recent entries are real; the older ones are still being
-      backfilled from memory, so treat them as rough drafts for now.
+      Newest first. This page is archived, so December 2026 is the last entry.
     hate: >-
-      Read this before making me explain my own injury to you. Older entries
-      remain under reconstruction.
+      Read this before making me explain my own injury to you. The log closed in
+      December 2026.
   entries:
-    - date: "July 29"
+    - date: "December 16"
       text:
         healing: >-
-          Started PT today and told my physical therapist my exit goal: a pistol
-          squat, something I couldn't do even before the injury, so we're aiming
-          high. Sutures came out yesterday, so the knee's a little bloody. Pain is
-          minimal now, mostly only when I fully straighten it. Swelling's hanging
-          on, especially on the outer side. No crutches, no brace. Walking,
-          sleeping fine, mentally coping. Slightly encouraged, thoroughly confused.
+          Five months out. The knee is functional. Lateral swelling is minimal
+          unless I've done something high impact. I'm running again and back to
+          interval training, which is great, though my cardio took a real hit
+          from months of not running. Climbing is going well, with the occasional
+          5.11a. Still no pistol squat, and I'm still managing pain from the
+          injury. I'm archiving this page now, since there's not much left to
+          report. Thanks for following along.
+        hate: >-
+          Five months. The knee is functional. Lateral swelling now appears only
+          after high-impact activity, as a reminder. Running resumed; interval
+          training resumed; cardio filed a formal complaint about the months off.
+          Climbing continues, occasionally at 5.11a. Pistol squat: not achieved.
+          Pain: still under management. This log is now closed. Attendance noted.
+    - date: "Early November"
+      text:
+        healing: >-
+          Cleared to start running again. Slowly, carefully, and very happily.
+        hate: >-
+          Running privileges restored. The lungs were not consulted.
+    - date: "September"
+      text:
+        healing: >-
+          Cleared to climb in early September, and I was back on the wall fast,
+          occasionally getting up a 5.11a. On the 9th I had another visit with
+          the surgeon's office to track progress and pain, since I still have
+          persistent pain from the cartilage lesion they found during the July
+          surgery.
+        hate: >-
+          Climbing reauthorized in early September. Returned to the wall at
+          once, occasionally at 5.11a, lessons still unlearned. September 9:
+          surgeon review. The cartilage lesion discovered in July continues to
+          file grievances.
+    - date: "August 14"
+      text:
+        healing: >-
+          Started PT and told my physical therapist my exit goal: a pistol squat,
+          something I couldn't do even before the injury, so we're aiming high.
+          The work is strengthening and stabilizing everything around the knee:
+          quads, hamstrings, and glute medius.
         hate: >-
           PT began. I informed the physical therapist that my exit criterion is a
-          pistol squat, a feat I could not perform before the injury either, so
-          expectations are calibrated accordingly. Sutures removed yesterday; the
-          knee now leaks in protest. Pain: minimal, strictly upon full extension.
-          Swelling: present, lateral, refusing to leave. No crutches, no brace.
-          Walking. Sleeping fine. Coping, allegedly.
+          pistol squat, a feat I could not perform before the injury either.
+          Assigned labor: quads, hamstrings, glute medius. All of them are
+          complaining.
+    - date: "July 28"
+      text:
+        healing: >-
+          First post-op appointment, and sutures out. The surgeon's office walked
+          me through every option on the table: a MACI or OATS cartilage repair,
+          a lateral lengthening, MPFL reconstruction, and a TTO. A lot to take
+          in. The swelling is hanging on, mostly on the outer side of the knee,
+          same as before surgery.
+        hate: >-
+          Post-op appointment. Sutures removed. I was presented with a menu of
+          further procedures: MACI or OATS, lateral lengthening, MPFL
+          reconstruction, TTO. I did not order any of them. Lateral swelling
+          persists, as it did before the surgery. Consistent, at least.
+    - date: "July 20"
+      text:
+        healing: >-
+          Up and hobbling around. My gait is pretty rough, but I'm getting
+          around without crutches.
+        hate: >-
+          Mobile. No crutches. Gait best described as a war crime.
     - date: "July 19"
       text:
         healing: >-
-          Home and set up on the couch with approximately nine pillows. Pain is
-          manageable, mostly just tired. Gus thinks the ice machine is a threat.
+          Home and set up on the couch with approximately nine pillows. Very
+          grateful for the bedside ice machine, and for friends picking up
+          groceries and helping around the house. Gus thinks the ice machine is
+          a threat.
         hate: >-
-          Home. Immobilized. Ice machine screaming. Every object in this room
-          has become an enemy.
+          Home. Immobilized. Ice machine screaming. Friends deliver supplies.
+          Every object in this room has become an enemy.
     - date: "July 17"
       text:
         healing: >-
-          Surgery went well, no complications. Doctor was happy with how
-          everything looked. Groggy but grateful.
+          Surgery went well, no complications. Groggy but grateful. Celebrated
+          with my first gluten-free Reuben from Saul's in Berkeley.
         hate: >-
           Repair completed without complications. Still an appalling way to
-          spend a Friday.
+          spend a Friday. Compensation: one gluten-free Reuben, Saul's, Berkeley.
     - date: "July 10"
       text:
         healing: >-
@@ -192,10 +253,10 @@ story:
       text:
         healing: "Full-thickness cartilage loss on one region of the patella, a loose fragment floating in the joint, and an MPFL that's still partly damaged. Everything else looked healthy."
         hate: "Full-thickness cartilage loss on the patella, one loose fragment loitering in the joint, MPFL still compromised. The rest of the knee: annoyingly fine."
-    - label: "Recovery plan"
+    - label: "Recovery so far"
       text:
-        healing: "PT started July 29. Follow-up with the surgeon in late August to decide next steps."
-        hate: "PT commenced July 29. Surgeon follow-up (sentencing) in late August."
+        healing: "PT from August 14. Further options discussed: MACI or OATS cartilage repair, lateral lengthening, MPFL reconstruction, TTO. As of December 2026 the knee is functional and I'm running and climbing, still managing pain from the cartilage lesion."
+        hate: "PT from August 14. Further procedures on the menu: MACI or OATS, lateral lengthening, MPFL reconstruction, TTO. As of December 2026: functional, running, climbing, cartilage still filing grievances."
   feelings_title:
     healing: "How it happened"
     hate: "Statement of events"
@@ -227,26 +288,25 @@ journal:
     healing: "Journal"
     hate: "Hostile record"
   introduction:
-    healing: "Longer thoughts, when I feel like writing them. Still under construction, like my knee, so there is not much here yet."
-    hate: "Statements entered without mitigation. This section is not yet operational; the record remains sealed."
+    healing: "I meant to write longer entries here. I never did, and the page is archived now."
+    hate: "This section was never made operational. The record is sealed."
   entries:
     - date:
-        healing: "Coming soon"
-        hate: "Pending"
+        healing: "December 2026"
+        hate: "Closed"
       text:
         healing: >-
-          Still writing this part. My knee is not the only thing that is a work in
-          progress. Check back once I have thoughts worth typing.
+          No long-form thoughts after all. The updates tab is the full story.
         hate: >-
-          Entry pending. The record is not yet ready for the prosecution.
+          No statements were entered. See the complaint log.
 
 help:
   title:
     healing: "If you're wondering how to help"
     hate: "Ways to be less useless"
   introduction:
-    healing: "If you're reading this, you probably love me, and I love you right back. To make it easy, here are some specific things that genuinely help right now. Pick whichever one feels good to you."
-    hate: "You are here, therefore you care. Acceptable. Below are pre-approved ways to act on it. Select one."
+    healing: "I wrote this while I was laid up. I'm back on my feet, so I don't need any of it now, but I'm leaving it up as a list of what helps someone stuck at home recovering."
+    hate: "Archived demands, no longer in force. Still correct. Apply them to the next injured person you know."
   columns:
     - items:
         - label: "Get me out of the house"
@@ -306,8 +366,8 @@ note:
     healing: "Leave me a note"
     hate: "Address your remarks"
   introduction:
-    healing: "Say hi, send encouragement, or just let me know you stopped by."
-    hate: "Compliments, useful information, and silence are all acceptable."
+    healing: "The page is archived, but notes still reach me. Say hi or let me know you stopped by."
+    hate: "Archived, not closed. Compliments, useful information, and silence are all acceptable."
   submit:
     healing: "Send my note"
     hate: "Transmit"
@@ -324,5 +384,5 @@ note:
       hate: "Your note is private. Keep it that way."
 
 footer:
-  healing: "Made with a little rest and a lot of care · Please check here before texting."
-  hate: "Recovery continues. Questions already answered above will be judged."
+  healing: "Made with a little rest and a lot of care · Archived December 2026, no longer updated."
+  hate: "Recovery continues off the record. This page does not."
