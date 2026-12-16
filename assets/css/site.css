@@ -170,8 +170,8 @@ dl.skills { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 10p
   .print-contact { font: 8.5pt var(--mono); color: #555; text-transform: none; margin-top: 2px; }
   .resume-head { display: block; }
   .page-title { display: none; }
-  .page-sub { margin: 0; font-size: 9pt; color: #c25e14; }
-  .resume-headline { font-size: 10pt; color: #1d1d1d; margin-top: 2px; }
+  .page-sub { display: none; }
+  .resume-headline { font-size: 10pt; color: #c25e14; margin-top: 2px; }
   .resume { max-width: none; }
   .rsec { grid-template-columns: 92px minmax(0, 1fr); column-gap: 14px; padding: 6px 0; border-top: 1px solid #cfd8e6; }
   .rsec > h2 { font-size: 8.5pt; color: #2f6db3; padding-top: 1px; }
