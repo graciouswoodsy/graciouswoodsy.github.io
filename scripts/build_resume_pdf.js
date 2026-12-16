@@ -5,7 +5,6 @@ const { chromium } = require('playwright');
   const b = await chromium.launch();
   const p = await b.newPage();
   await p.goto(process.env.RESUME_URL || 'http://127.0.0.1:4123/resume/');
-  await p.evaluate(() => document.querySelectorAll('details').forEach(d => (d.open = true)));
   await p.emulateMedia({ media: 'print' });
   await p.pdf({ path: 'assets/resume.pdf', format: 'Letter', printBackground: true, preferCSSPageSize: true });
   await b.close();
