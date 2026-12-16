@@ -563,8 +563,26 @@ footer {
   text-align: left;
 }
 
-.footer-mood {
+/* Mood toggle sits at the right end of the headline row; the row carries the rule. */
+.headline-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 2px solid var(--rule);
+}
+
+.headline-row .sw-big {
+  flex: 1 1 auto;
+  min-width: 0;
+  border-bottom: 0;
+}
+
+.header-mood {
   flex: 0 0 auto;
+}
+
+body.rage .headline-row {
+  border-bottom-color: var(--mark);
 }
 
 /* Blood mode keeps the same site and directs the anger into its content. */

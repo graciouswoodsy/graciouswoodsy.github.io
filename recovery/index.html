@@ -35,7 +35,10 @@ redirect_from:
       <div class="banner-right">
         <div class="headline">
           <p class="sw-top"><span class="mood-s">{{ c.header.status.healing | replace: day_token, day_html }}</span><span class="mood-r">{{ c.header.status.hate | replace: day_token, day_html }}</span></p>
-          <h1 class="sw-big">{% include recovery/mood.html pair=c.header.headline %}</h1>
+          <div class="headline-row">
+            <h1 class="sw-big">{% include recovery/mood.html pair=c.header.headline %}</h1>
+            <button class="leg-btn header-mood" id="moodToggle" type="button" title="Switch to dark mode" aria-label="Switch to dark mode" aria-pressed="false">🦵</button>
+          </div>
           <p class="sw-meta">{% include recovery/mood.html pair=c.header.updated %}</p>
         </div>
 
@@ -187,7 +190,6 @@ redirect_from:
 
   <footer>
     <span class="footer-copy">{% include recovery/mood.html pair=c.footer %}</span>
-    <button class="leg-btn footer-mood" id="moodToggle" type="button" title="Switch to dark mode" aria-label="Switch to dark mode" aria-pressed="false">🦵</button>
   </footer>
 
   <script>

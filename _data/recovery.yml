@@ -2,7 +2,7 @@
 # Every healing/hate pair reserves the same space, so changing modes does not move the layout.
 
 settings:
-  asset_version: "1"
+  asset_version: "2"
   # Day 1 = surgery day. The header's {day} placeholder counts up from here,
   # recomputed in the visitor's browser so it stays current between builds.
   surgery_date: "2026-07-17"
