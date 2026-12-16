@@ -131,8 +131,10 @@ div.row:hover { opacity: 1; }
 .role ul { margin: 8px 0 0; padding-left: 18px; font-size: 15px; line-height: 1.6; color: #C9CED8; }
 .role li { margin-bottom: 6px; }
 .role .note { font-size: 14px; line-height: 1.55; color: var(--sub); margin-top: 8px; }
-dl.skills { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 10px 24px; margin: 0; font-size: 15px; line-height: 1.55; }
-.skills dt { color: var(--text); }
+dl.skills { display: grid; grid-template-columns: 194px minmax(0, 1fr); column-gap: 0; margin: 0; font-size: 15px; line-height: 1.55; }
+.skills dt, .skills dd { padding: 12px 0; border-top: 1px solid var(--edge); }
+.skills dt:first-of-type, .skills dd:first-of-type { border-top: 0; padding-top: 0; }
+.skills dt { color: var(--work); padding-right: 24px; }
 .skills dd { margin: 0; color: #C9CED8; }
 
 /* phones and narrow windows: sidebar becomes a top bar */
@@ -153,6 +155,7 @@ dl.skills { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 10p
   .rsec { grid-template-columns: 1fr; row-gap: 14px; }
   .role-head { flex-direction: column; gap: 4px; }
   dl.skills { grid-template-columns: 1fr; }
+  .skills dd { border-top: 0; padding-top: 2px; }
 }
 @media (max-width: 520px) { .socials { display: none; } }
 
@@ -189,5 +192,6 @@ dl.skills { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 10p
   .role .note { font-size: 8.3pt; margin-top: 2px; }
   dl.skills { grid-template-columns: 100px minmax(0, 1fr); gap: 1px 12px; margin: 0; }
   .skills dt { color: #1d1d1d; }
+  .skills dt, .skills dd { padding: 1px 0; border-top: 0; }
   a { color: inherit; }
 }
