@@ -58,7 +58,7 @@ a:hover { opacity: 0.75; }
 /* home: trace field. The canvas draws a tilted band of channels here and fades it out at the
    edges (no outline); it rises behind the subtitle by design. */
 .main { position: relative; }
-.trace-field { pointer-events: none; height: 210px; margin-top: -130px; }
+.trace-field { pointer-events: none; height: 210px; margin-top: -130px; margin-bottom: -60px}
 @media (max-width: 820px) { .trace-field { height: 150px; margin-top: -70px; } }
 
 /* list rows (home previews + indexes) */
