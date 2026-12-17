@@ -38,7 +38,7 @@
       {{ content }}
     </main>
   </div>
-  {% if page.traces %}<script src="{{ '/assets/js/traces.js' | relative_url }}" defer></script>{% endif %}
+  {% if page.traces %}<script src="{{ '/assets/js/traces.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
   <script src="{{ '/assets/js/filters.js' | relative_url }}" defer></script>
 </body>
 </html>
