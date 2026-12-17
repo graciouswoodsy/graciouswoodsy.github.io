@@ -37,5 +37,7 @@ traces: field
     var v = new URLSearchParams(location.search).get('field') === 'b' ? 'b' : 'a';
     document.body.classList.add('tf-' + v);
     document.querySelector('.field-' + v).setAttribute('data-trace-field', '');
+    // ?depth=1: tilt the field into the screen.
+    if (new URLSearchParams(location.search).get('depth') === '1') { document.body.setAttribute('data-traces-depth', ''); document.body.classList.add('tf-depth'); }
   })();
 </script>
