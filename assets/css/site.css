@@ -1,7 +1,7 @@
 /* Site design: "G3" direction (dark slate, recording-trace band on home, left sidebar).
    Tokens mirror the values Grace picked in the design canvas. */
 :root {
-  --bg: #1D2738;
+  --bg: #10172B;
   --text: #ECECE8;
   --body: #D9DCE2;
   --sub: #A9B2C3;
@@ -10,8 +10,8 @@
   --divider: #8EC5FF;
   --work: #FFDAB5;
   --life: #E8D18A;
-  --panel: #263247;
-  --edge: #33405A;
+  --panel: #18213A;
+  --edge: #263350;
   --sans: 'Space Grotesk', system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
   --sidebar: 168px;
