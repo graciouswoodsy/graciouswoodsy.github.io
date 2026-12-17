@@ -6,6 +6,7 @@
   --body: #D9DCE2;
   --sub: #A9B2C3;
   --slash: #FF9447;
+  --hover: #FFB570;
   --header: #8EC5FF;
   --divider: #8EC5FF;
   --work: #FFDAB5;
@@ -20,7 +21,15 @@
 html, body { margin: 0; background: var(--bg); color: var(--text); }
 body { font-family: var(--sans); text-transform: lowercase; -webkit-font-smoothing: antialiased; }
 a { color: var(--text); text-decoration: none; }
-a:hover { opacity: 0.75; }
+/* hover/focus: links brighten toward the accent instead of fading */
+a { transition: color .15s, background-color .15s, border-color .15s; }
+a:hover, a:focus-visible { color: var(--hover); }
+.nav a:hover, .nav a:focus-visible, .socials a:hover, .socials a:focus-visible { color: var(--text); }
+.nav a:hover .slash, .nav a:focus-visible .slash { color: var(--slash); }
+a.row:hover .row-title, a.row:focus-visible .row-title { color: var(--hover); }
+a.row:hover .row-date, a.row:focus-visible .row-date { color: var(--text); }
+.contact-row:hover .name, .contact-row:hover .go, .contact-row:hover .ic { color: var(--hover); }
+.prose a:hover, .reading a:hover, .resume-contact a:hover { color: var(--hover); text-decoration: underline; text-underline-offset: 3px; }
 
 #traces { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 0; }
 
@@ -81,6 +90,7 @@ div.row:hover { opacity: 1; }
 .filters { display: flex; gap: 8px; align-items: center; }
 .filters-label { font-family: var(--mono); font-size: 12px; color: var(--sub); margin-right: 6px; }
 .chip { font: 12px var(--mono); text-transform: lowercase; padding: 4px 12px; border-radius: 999px; background: none; cursor: pointer; border: 1px solid var(--divider); color: var(--sub); }
+.chip:hover { border-color: var(--header); color: var(--text); }
 .chip.is-on { border-color: var(--header); color: var(--header); }
 
 /* long-form reading: normal case */
@@ -124,6 +134,7 @@ div.row:hover { opacity: 1; }
 
 /* resume */
 .resume-head { display: flex; justify-content: space-between; align-items: flex-end; max-width: 940px; gap: 24px; }
+.pill:hover, .pill:focus-visible { background: var(--slash); border-color: var(--slash); color: var(--bg); }
 .pill { font-family: var(--mono); font-size: 13px; color: var(--slash); border: 1px solid color-mix(in srgb, var(--slash) 55%, transparent); border-radius: 999px; padding: 8px 16px; white-space: nowrap; }
 .resume { max-width: 940px; }
 .rsec { display: grid; grid-template-columns: 150px minmax(0, 1fr); column-gap: 40px; padding: 28px 0; border-top: 1px solid var(--divider); }
