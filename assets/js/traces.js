@@ -74,6 +74,17 @@
     return [R.t + R.h * (sc - S_FAR) / (1 - S_FAR), sc];
   }
   function cxField() { return R.l + R.w / 2; }
+  // Interaction works on the plane, not the screen: each row has a depth coordinate (in near-row
+  // pixels), and the cursor is unprojected onto the plane, so the spotlight, bursts and click
+  // response stay round on the plane and shrink with distance on screen.
+  function depthK() { return R.h / (1 - S_FAR); }
+  function rowDepth(c) { if (!PERSP) return chY(c); return K_D / rowProj(chY(c))[1]; }
+  function mouseWorld(px, py) {
+    if (!PERSP) return { x: px, d: py };
+    var sc = Math.max(0.05, S_FAR + (py - R.t) / R.h * (1 - S_FAR));
+    return { x: cxField() + (px - cxField()) / sc, d: K_D / sc };
+  }
+  var K_D = 1, ROW_D = 22;
 
   window.addEventListener('pointermove', function (e) { m = { x: e.clientX, y: e.clientY }; }, { passive: true });
   document.addEventListener('pointerleave', function () { m = { x: -999, y: -999 }; });
@@ -83,11 +94,12 @@
     var p = { x: e.clientX, y: e.clientY };
     if (!PERSP && mask(p.x, p.y)[1] < 0.05) return;
     if (PERSP && (p.x < R.l - 40 || p.x > R.l + R.w + 40 || p.y < R.t - 40 || p.y > R.t + R.h + 40)) return;
-    events.push({ cx: p.x, cy: p.y, t0: t });
+    var pw = mouseWorld(p.x, p.y);
+    events.push({ wx: pw.x, wd: pw.d, t0: t });
     for (var c = 0; c < CH; c++) {
-      var pr = rowProj(chY(c)), d = Math.abs(p.y - pr[0]) / (GAP * pr[1]);
+      var d = Math.abs(pw.d - rowDepth(c)) / ROW_D;
       if (d > 4) continue;
-      var wx = cxField() + (p.x - cxField()) / pr[1];
+      var wx = pw.x;
       for (var k = 0; k < 2; k++) (function (c, wx) {
         setTimeout(function () { fire(c, wx + (Math.random() - 0.5) * 60, 7 + Math.random() * 3); }, d * 70 + Math.random() * 200);
       })(c, wx);
@@ -99,6 +111,9 @@
   function draw() {
     measure();
     var spot = m.x > -900;
+    K_D = PERSP ? depthK() : 1;
+    ROW_D = PERSP ? K_D * (Z_FAR - 1) / Math.max(1, CH - 1) : GAP;
+    var mw = mouseWorld(m.x, m.y);
     var x0 = PERSP ? cxField() - R.w * 1.3 : FIELD ? Math.max(0, R.l - R.w * 0.25) : 0;
     var x1 = PERSP ? cxField() + R.w * 1.3 : FIELD ? Math.min(W, R.l + R.w * 1.25) : W;
     XOFF = PERSP ? x0 : 0;
@@ -107,8 +122,8 @@
       for (var c = 0; c < CH; c++) {
         var by0 = chY(c);
         if (Math.random() < 0.06) { var x = x0 + Math.random() * (x1 - x0); if (slow(x, c, t) < -0.5 && mask(x, by0)[0] > 0.3) fire(c, x, 9 + Math.random() * 5); }
-        var pr = rowProj(by0), mxw = cxField() + (m.x - cxField()) / pr[1], dy = Math.abs(m.y - pr[0]), lim = 50 * Math.max(0.5, pr[1]);
-        if (dy < lim && mask(mxw, by0)[1] > 0.1 && Math.random() < 0.3 * I * (1 - dy / lim)) fire(c, mxw + (Math.random() - 0.5) * 60, (5 + Math.random() * 4) * Math.min(1.5, 0.6 + 0.4 * I));
+        var dy = Math.abs(mw.d - rowDepth(c)), lim = PERSP ? 2.2 * ROW_D : 50;
+        if (spot && dy < lim && mask(mw.x, by0)[1] > 0.1 && Math.random() < 0.3 * I * (1 - dy / lim)) fire(c, mw.x + (Math.random() - 0.5) * 60, (5 + Math.random() * 4) * Math.min(1.5, 0.6 + 0.4 * I));
       }
       while (spikes.length && t - spikes[0].t0 > 1.4) spikes.shift();
       while (events.length && t - events[0].t0 > 2.5) events.shift();
@@ -117,15 +132,15 @@
     ctx.strokeStyle = COLOR;
     var ys = new Float32Array(N), xs = new Float32Array(N), cx = cxField();
     for (var c = 0; c < CH; c++) {
-      var wy = chY(c), pr = rowProj(wy), by = pr[0], sc = pr[1];
+      var wy = chY(c), pr = rowProj(wy), by = pr[0], sc = pr[1], rd = rowDepth(c), mdd = rd - mw.d;
       if (by < -20 || by > H + 20) continue;
       for (var i = i0; i <= i1; i++) {
         var x = XOFF + i * STEP, X = PERSP ? cx + (x - cx) * sc : x, v = lfp(x, c, t);
         xs[i] = X;
-        if (spot) { var ddx = X - m.x, ddy = by - m.y, g = Math.exp(-(ddx * ddx + ddy * ddy) / 12100); if (g > 0.05) v += I * g * Math.sin(x * 0.45 - t * 30 + c * 1.7); }
+        if (spot) { var ddx = x - mw.x, ddy = mdd, g = Math.exp(-(ddx * ddx + ddy * ddy) / 12100); if (g > 0.05) v += I * g * Math.sin(x * 0.45 - t * 30 + c * 1.7); }
         for (var e = 0; e < events.length; e++) {
-          var ev = events[e], tau = t - ev.t0 - Math.abs(ev.cy - by) / GAP * 0.06;
-          if (tau > 0) { var dx = (X - ev.cx) / 60; v += -6 * I * Math.exp(-Math.pow((ev.cy - by) / (3 * GAP), 2)) * Math.exp(-dx * dx) * (tau / 0.25) * Math.exp(1 - tau / 0.25); }
+          var ev = events[e], rows = (ev.wd - rd) / ROW_D, tau = t - ev.t0 - Math.abs(rows) * 0.06;
+          if (tau > 0) { var dx = (x - ev.wx) / 60; v += -6 * I * Math.exp(-Math.pow(rows / 3, 2)) * Math.exp(-dx * dx) * (tau / 0.25) * Math.exp(1 - tau / 0.25); }
         }
         ys[i] = v + (reduced ? 0 : (Math.random() - 0.5) * 0.8);
       }
@@ -140,7 +155,7 @@
       var level = -1;
       for (var i = i0 + 1; i <= i1; i++) {
         var x = XOFF + i * STEP, X = xs[i], mk = mask(x, wy), a = BASE * mk[0] * fog;
-        if (spot) { var dx2 = X - m.x, dy2 = ys[i] - m.y; a += (SPOT_MAX - BASE) * mk[1] * fog * Math.exp(-(dx2 * dx2 + dy2 * dy2) / (SR * SR)); }
+        if (spot) { var dx2 = x - mw.x, dy2 = PERSP ? mdd : ys[i] - m.y; a += (SPOT_MAX - BASE) * mk[1] * fog * Math.exp(-(dx2 * dx2 + dy2 * dy2) / (SR * SR)); }
         var q = Math.round(a * 20);
         if (q !== level) {
           if (level > 0) ctx.stroke();
