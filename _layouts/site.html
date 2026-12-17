@@ -13,8 +13,8 @@
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% feed_meta %}
 </head>
-<body data-traces="{{ page.traces | default: 'full' }}">
-  <canvas id="traces" aria-hidden="true"></canvas>
+<body{% if page.traces %} data-traces="{{ page.traces }}"{% endif %}>
+  {% if page.traces %}<canvas id="traces" aria-hidden="true"></canvas>{% endif %}
   <div class="shell">
     <aside class="sidebar">
       <div class="sidebar-top">
@@ -38,7 +38,7 @@
       {{ content }}
     </main>
   </div>
-  <script src="{{ '/assets/js/traces.js' | relative_url }}" defer></script>
+  {% if page.traces %}<script src="{{ '/assets/js/traces.js' | relative_url }}" defer></script>{% endif %}
   <script src="{{ '/assets/js/filters.js' | relative_url }}" defer></script>
 </body>
 </html>

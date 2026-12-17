@@ -4,11 +4,14 @@ title: "grace woods · neuroengineer & applied physicist"
 head_title: "grace woods · neuroengineer & applied physicist"
 description: "Grace Woods is a neuroengineer and applied physicist (PhD, Stanford) in the San Francisco Bay Area who likes building things and helping people."
 nav: home
+traces: depth
 ---
 <header class="hero">
   <h1>Grace Woods</h1>
   <div class="lines"><span>human · neuroengineer · applied physicist</span><span>san francisco bay area, ca</span></div>
 </header>
+
+<div class="trace-field" data-trace-field aria-hidden="true"></div>
 
 <div class="previews">
   <section>
@@ -26,3 +29,4 @@ nav: home
     {% endfor %}
   </section>
 </div>
+

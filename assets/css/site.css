@@ -1,4 +1,4 @@
-/* Site design: "G3" direction (dark slate, full-page recording traces, left sidebar).
+/* Site design: "G3" direction (dark slate, recording-trace band on home, left sidebar).
    Tokens mirror the values Grace picked in the design canvas. */
 :root {
   --bg: #1D2738;
@@ -54,6 +54,12 @@ a:hover { opacity: 0.75; }
 .previews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; margin-top: 8px; }
 .previews section { display: flex; flex-direction: column; }
 .label { font-family: var(--mono); font-size: 16px; color: var(--header); padding-bottom: 12px; }
+
+/* home: trace field. The canvas draws a tilted band of channels here and fades it out at the
+   edges (no outline); it rises behind the subtitle by design. */
+.main { position: relative; }
+.trace-field { pointer-events: none; height: 210px; margin-top: -130px; }
+@media (max-width: 820px) { .trace-field { height: 150px; margin-top: -70px; } }
 
 /* list rows (home previews + indexes) */
 .rows { display: flex; flex-direction: column; max-width: 860px; }
