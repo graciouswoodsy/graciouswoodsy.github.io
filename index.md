@@ -4,15 +4,14 @@ title: "grace woods · neuroengineer & applied physicist"
 head_title: "grace woods · neuroengineer & applied physicist"
 description: "Grace Woods is a neuroengineer and applied physicist (PhD, Stanford) in the San Francisco Bay Area who likes building things and helping people."
 nav: home
-traces: field
+traces: depth
 ---
-<div class="trace-field field-a" aria-hidden="true"></div>
 <header class="hero">
   <h1>Grace Woods</h1>
   <div class="lines"><span>human · neuroengineer · applied physicist</span><span>san francisco bay area, ca</span></div>
 </header>
 
-<div class="trace-field field-b" aria-hidden="true"></div>
+<div class="trace-field" data-trace-field aria-hidden="true"></div>
 
 <div class="previews">
   <section>
@@ -31,13 +30,3 @@ traces: field
   </section>
 </div>
 
-<script>
-  // Mockup: ?field=a (upper right, default) or ?field=b (band under the header).
-  (function () {
-    var v = new URLSearchParams(location.search).get('field') === 'b' ? 'b' : 'a';
-    document.body.classList.add('tf-' + v);
-    document.querySelector('.field-' + v).setAttribute('data-trace-field', '');
-    // ?depth=1: tilt the field into the screen.
-    if (new URLSearchParams(location.search).get('depth') === '1') { document.body.setAttribute('data-traces-depth', ''); document.body.classList.add('tf-depth'); }
-  })();
-</script>

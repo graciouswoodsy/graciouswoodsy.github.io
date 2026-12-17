@@ -1,18 +1,19 @@
 // Recording traces: slow LFP waves with spikes, a soft cursor spotlight,
 // a firing burst near the cursor, and an evoked response on click.
-// Modes (body data-traces): "full" = whole viewport, "faint" = whole viewport at lower opacity,
-// "field" = contained soft field inside the element marked [data-trace-field], fading out
-// at organic edges with no outline. The cursor reveals the traces a little past the field's edge.
+// Modes (page front matter `traces:`, set on body data-traces): "full" = whole viewport,
+// "faint" = whole viewport at lower opacity, "field" = contained soft field inside the element
+// marked [data-trace-field], fading out at organic edges with no outline, "depth" = the same field
+// tilted into the screen (far rows smaller and fainter). The cursor reveals traces a little past the edge.
 (function () {
   var el = document.getElementById('traces');
   if (!el || !el.getContext) return;
   var ctx = el.getContext('2d');
   var mode = document.body.dataset.traces || 'full';
-  var fieldEl = mode === 'field' ? document.querySelector('[data-trace-field]') : null;
-  if (mode === 'field' && !fieldEl) return;
+  var fieldEl = mode === 'field' || mode === 'depth' ? document.querySelector('[data-trace-field]') : null;
+  if ((mode === 'field' || mode === 'depth') && !fieldEl) return;
   var FIELD = !!fieldEl;
   // Depth: rows lie on a plane tilted away from the viewer (far rows at the top, smaller and fainter).
-  var PERSP = FIELD && document.body.hasAttribute('data-traces-depth');
+  var PERSP = FIELD && mode === 'depth';
   var Z_FAR = 3.2, XOFF = 0;
   var BASE = mode === 'faint' ? 0.16 : PERSP ? 0.46 : FIELD ? 0.34 : 0.28;
   var COLOR = '#8EC5FF', I = 0.7, SR = FIELD ? 160 : 200, SPOT_MAX = PERSP ? 0.95 : Math.min(1, 0.4 + 0.25 * I);
