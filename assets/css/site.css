@@ -31,7 +31,11 @@ a.row:hover .row-date, a.row:focus-visible .row-date { color: var(--hover); }
 .contact-row:hover .name, .contact-row:hover .go, .contact-row:hover .ic { color: var(--hover); }
 .prose a:hover, .reading a:hover, .resume-contact a:hover { color: var(--hover); text-decoration: underline; text-underline-offset: 3px; }
 
-#traces { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 0; }
+#traces { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 0; opacity: 0; transition: opacity 0.9s ease; }
+#traces.on { opacity: 1; }
+/* Field modes: the canvas sits inside the field and scrolls with the page (size and offset set by traces.js). */
+#traces.in-field { position: absolute; inset: auto; z-index: -1; }
+.trace-field { position: relative; }
 
 .shell { position: relative; z-index: 1; display: flex; min-height: 100vh; }
 
