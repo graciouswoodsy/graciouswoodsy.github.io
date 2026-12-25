@@ -1,18 +1,18 @@
-/* Site design: "G3" direction (dark slate, recording-trace band on home, left sidebar).
+/* Site design: "G3" direction (dark bronze background since Dec 2026, recording-trace band on home, left sidebar).
    Tokens mirror the values Grace picked in the design canvas. */
 :root {
-  --bg: #10172B;
+  --bg: #1E1711;
   --text: #ECECE8;
   --body: #D9DCE2;
   --sub: #A9B2C3;
-  --slash: #FF9447;
-  --hover: #FFB570;
+  --slash: #FF6A3D;
+  --hover: #FF9270;
   --header: #8EC5FF;
   --divider: #8EC5FF;
-  --work: #FFDAB5;
-  --life: #E8D18A;
-  --panel: #18213A;
-  --edge: #263350;
+  --work: #A3BEDD;
+  --life: #D6A58E;
+  --panel: #2A2119;
+  --edge: #4E3B28;
   --sans: 'Space Grotesk', system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
   --sidebar: 168px;
@@ -27,7 +27,7 @@ a:hover, a:focus-visible { color: var(--hover); }
 .nav a:hover, .nav a:focus-visible, .socials a:hover, .socials a:focus-visible { color: var(--text); }
 .nav a:hover .slash, .nav a:focus-visible .slash { color: var(--slash); }
 a.row:hover .row-title, a.row:focus-visible .row-title { color: var(--hover); }
-a.row:hover .row-date, a.row:focus-visible .row-date { color: var(--text); }
+a.row:hover .row-date, a.row:focus-visible .row-date { color: var(--hover); }
 .contact-row:hover .name, .contact-row:hover .go, .contact-row:hover .ic { color: var(--hover); }
 .prose a:hover, .reading a:hover, .resume-contact a:hover { color: var(--hover); text-decoration: underline; text-underline-offset: 3px; }
 
