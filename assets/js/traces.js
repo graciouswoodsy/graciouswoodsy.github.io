@@ -12,6 +12,11 @@
   var fieldEl = mode === 'field' || mode === 'depth' ? document.querySelector('[data-trace-field]') : null;
   if ((mode === 'field' || mode === 'depth') && !fieldEl) return;
   var FIELD = !!fieldEl;
+  // Field modes: the canvas lives inside the field element and scrolls with the page like an
+  // image, so it never has to chase the scroll position (that lagged and jumped on phones).
+  // It spans the viewport width and extends PAD px above and below the field.
+  var PAD = 90;
+  if (FIELD) { fieldEl.appendChild(el); el.classList.add('in-field'); }
   // Depth: rows lie on a plane tilted away from the viewer (far rows at the top, smaller and fainter).
   var PERSP = FIELD && mode === 'depth';
   var Z_FAR = 3.2, XOFF = 0;
@@ -21,32 +26,43 @@
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var W = 0, H = 0, N = 0, CH = 0, GAP = 22, Y0 = 20, dpr = 1;
   var R = { l: 0, t: 0, w: 0, h: 0 }; // field rect in viewport coords
-  var spikes = [], events = [], m = { x: -999, y: -999 }, t = 0, last = 0;
+  var spikes = [], events = [], m = { x: -999, y: -999 }, mc = { x: -999, y: -999 }, t = 0, last = 0;
+  var sizeKey = '';
 
-  function measure() {
-    if (FIELD) {
-      var b = fieldEl.getBoundingClientRect();
-      if (b.width !== R.w || b.height !== R.h) {
-        CH = Math.max(4, Math.round(b.height / GAP_TARGET));
-        GAP = b.height / CH; Y0 = GAP / 2;
-      }
-      R = { l: b.left, t: b.top, w: b.width, h: b.height };
-    } else {
-      R = { l: 0, t: 0, w: W, h: H };
-    }
-  }
+  // Canvas coordinates: in field modes, (0, 0) is the canvas's top-left corner (viewport left
+  // edge, PAD above the field); otherwise it is the viewport.
   function resize() {
-    dpr = Math.min(2, window.devicePixelRatio || 1);
-    W = window.innerWidth; H = window.innerHeight;
+    var vw = document.documentElement.clientWidth || window.innerWidth;
+    var b = FIELD ? fieldEl.getBoundingClientRect() : null;
+    var w = vw, h = FIELD ? b.height + 2 * PAD : window.innerHeight;
+    var d = Math.min(2, window.devicePixelRatio || 1);
+    // Phones report a resize whenever the address bar grows or shrinks. In field modes only a
+    // real change in width or field size matters, so skip everything else.
+    var key = [w, h, d, FIELD ? Math.round(b.left) : 0].join(',');
+    if (key === sizeKey) return;
+    sizeKey = key; dpr = d; W = w; H = h;
+    el.style.width = W + 'px'; el.style.height = H + 'px';
     el.width = Math.round(W * dpr); el.height = Math.round(H * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     N = Math.ceil(W * 3 / STEP) + 2;
-    if (!FIELD) {
+    if (FIELD) {
+      el.style.left = (-b.left) + 'px'; el.style.top = (-PAD) + 'px';
+      R = { l: b.left, t: PAD, w: b.width, h: b.height };
+      CH = Math.max(4, Math.round(b.height / GAP_TARGET));
+      GAP = b.height / CH; Y0 = GAP / 2;
+    } else {
+      R = { l: 0, t: 0, w: W, h: H };
       CH = Math.max(6, Math.round((H - 20) / GAP_TARGET));
       GAP = (H - 20) / CH; Y0 = GAP / 2 + 10;
-    } else { R.w = -1; }
-    measure();
+    }
     if (reduced) draw();
+  }
+  // Pointer position in canvas coordinates.
+  function local(x, y) {
+    if (x < -900) return { x: -999, y: -999 };
+    if (!FIELD) return { x: x, y: y };
+    var r = el.getBoundingClientRect();
+    return { x: x - r.left, y: y - r.top };
   }
 
   // Soft field mask: squircle falloff with a slow, low-frequency wobble so the edge reads
@@ -86,12 +102,12 @@
   }
   var K_D = 1, ROW_D = 22;
 
-  window.addEventListener('pointermove', function (e) { m = { x: e.clientX, y: e.clientY }; }, { passive: true });
-  document.addEventListener('pointerleave', function () { m = { x: -999, y: -999 }; });
-  window.addEventListener('blur', function () { m = { x: -999, y: -999 }; });
+  window.addEventListener('pointermove', function (e) { mc = { x: e.clientX, y: e.clientY }; }, { passive: true });
+  document.addEventListener('pointerleave', function () { mc = { x: -999, y: -999 }; });
+  window.addEventListener('blur', function () { mc = { x: -999, y: -999 }; });
   window.addEventListener('click', function (e) {
     if (reduced) return;
-    var p = { x: e.clientX, y: e.clientY };
+    var p = local(e.clientX, e.clientY);
     if (!PERSP && mask(p.x, p.y)[1] < 0.05) return;
     if (PERSP && (p.x < R.l - 40 || p.x > R.l + R.w + 40 || p.y < R.t - 40 || p.y > R.t + R.h + 40)) return;
     var pw = mouseWorld(p.x, p.y);
@@ -106,10 +122,10 @@
     }
   });
   window.addEventListener('resize', resize);
-  if (FIELD) window.addEventListener('scroll', function () { if (reduced) { measure(); draw(); } }, { passive: true });
+  if (FIELD && window.ResizeObserver) new ResizeObserver(resize).observe(fieldEl);
 
   function draw() {
-    measure();
+    m = local(mc.x, mc.y);
     var spot = m.x > -900;
     K_D = PERSP ? depthK() : 1;
     ROW_D = PERSP ? K_D * (Z_FAR - 1) / Math.max(1, CH - 1) : GAP;
@@ -174,5 +190,8 @@
     last = now; t += dt; draw(); requestAnimationFrame(tick);
   }
   resize();
+  // Fade in on load instead of popping in.
+  draw();
+  requestAnimationFrame(function () { el.classList.add('on'); });
   if (!reduced) requestAnimationFrame(tick);
 })();
