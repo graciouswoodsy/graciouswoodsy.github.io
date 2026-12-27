@@ -22,5 +22,20 @@ jobs:
         run: ruby scripts/validate_recovery.rb
       - name: Check page titles and descriptions
         run: ruby scripts/check_page_meta.rb
+      - name: Check that styling stays in the shared stylesheet
+        run: ruby scripts/check_design.rb
       - name: Build Jekyll site
         run: bundle exec jekyll build --trace
+      - name: Build again with drafts, including the style sample post
+        run: bundle exec jekyll build --drafts --destination _site_check
+      - name: Open every page and check it is readable
+        run: |
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright@1.63.0
+          CHROME_PATH=/usr/bin/google-chrome node scripts/check_pages.js _site_check page-screenshots
+      - name: Save screenshots of every page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: page-screenshots
+          path: page-screenshots
+          if-no-files-found: ignore

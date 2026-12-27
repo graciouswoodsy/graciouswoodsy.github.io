@@ -21,7 +21,7 @@
   var PERSP = FIELD && mode === 'depth';
   var Z_FAR = 3.2, XOFF = 0;
   var BASE = mode === 'faint' ? 0.16 : PERSP ? 0.69 : FIELD ? 0.34 : 0.28;
-  var COLOR = '#8EC5FF', I = 0.7, SR = FIELD ? 160 : 200, SPOT_MAX = PERSP ? 0.95 : Math.min(1, 0.4 + 0.25 * I);
+  var COLOR = getComputedStyle(document.documentElement).getPropertyValue('--traces').trim(), I = 0.7, SR = FIELD ? 160 : 200, SPOT_MAX = PERSP ? 0.95 : Math.min(1, 0.4 + 0.25 * I);
   var STEP = 3, GAP_TARGET = FIELD ? 15 : 22.1;
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var W = 0, H = 0, N = 0, CH = 0, GAP = 22, Y0 = 20, dpr = 1;

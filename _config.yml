@@ -46,4 +46,5 @@ exclude:
   - CLAUDE.md
   - scripts
   - vendor
+  - node_modules
   - .bundle
