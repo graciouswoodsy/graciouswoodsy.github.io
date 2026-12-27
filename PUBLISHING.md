@@ -6,6 +6,8 @@ In Pages CMS, open **Projects**, add or edit an entry, and save. Order in the li
 
 ## Publishing a post
 
+To finish a post idea already in the list, open it under **Writing**, add the summary, text and tags, set **Date** to today, then turn **Published** on.
+
 1. Open https://app.pagescms.org, sign in with GitHub, pick this repo, then **Writing → New entry**.
 2. Fill in every required field:
    - **Title**: what shows as the page title and in Google results.
