@@ -25,7 +25,7 @@ traces: depth
   <section>
     <div class="label">projects</div>
     {% for p in site.data.projects limit: 2 %}
-      {% include site/item-row.html url=p.url title=p.title desc=p.desc tags=p.tags date=p.date %}
+      {% include site/project-row.html project=p %}
     {% endfor %}
   </section>
 </div>

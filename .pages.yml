@@ -56,8 +56,52 @@ content:
         label: Post
         type: rich-text
 
+  - name: project-pages
+    label: Project pages
+    type: collection
+    path: projects
+    exclude: [index.md]
+    filename: "{primary}.md"
+    view:
+      fields: [title, published, dates, tags]
+    fields:
+      - name: layout
+        type: string
+        hidden: true
+        default: project
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Summary
+        description: One or two sentences (about 150 characters). Shown in Google results and link previews.
+        type: text
+        required: true
+        pattern:
+          regex: "^[\\s\\S]{50,160}$"
+          message: Aim for 50 to 160 characters.
+      - name: dates
+        label: Dates
+        description: Shown under the title, such as 2018–2023.
+        type: string
+      - name: tags
+        label: Tags
+        type: select
+        options:
+          multiple: true
+          values: [work, life]
+      - name: published
+        label: Published
+        description: Turn off to keep this as a draft.
+        type: boolean
+        default: false
+      - name: body
+        label: Page
+        type: rich-text
+
   - name: projects
-    label: Projects
+    label: Projects list
     type: file
     path: _data/projects.yml
     description: Shown on /projects/ and the home page, newest first.
@@ -83,5 +127,5 @@ content:
         type: string
       - name: url
         label: Link
-        description: Leave empty if the project has no page yet.
+        description: For a project page, /projects/file-name/. The row becomes a link once that page is published.
         type: string

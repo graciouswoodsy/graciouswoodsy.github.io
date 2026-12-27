@@ -2,7 +2,9 @@
 
 ## Updating projects
 
-In Pages CMS, open **Projects**, add or edit an entry, and save. Order in the list is the order on the site (newest first).
+In Pages CMS, open **Projects list**, add or edit an entry, and save. Order in the list is the order on the site (newest first).
+
+To write a page for a project, open **Project pages**, edit the draft, and turn **Published** on when it's ready. In **Projects list**, set the entry's **Link** to `/projects/file-name/`; the row becomes a link once the page is published.
 
 ## Publishing a post
 

@@ -2,9 +2,9 @@
 layout: project
 title: "Flexible brain implants"
 description: "Grace Woods's Stanford PhD dissertation: building flexible brain implants to study aging, Alzheimer's disease, and cane toads."
-permalink: /projects/dissertation/
 dates: "2018–2023"
 tags: [work]
+published: false
 ---
 For my PhD in applied physics at Stanford, I built flexible brain implants and used them to record brain activity over time.
 
