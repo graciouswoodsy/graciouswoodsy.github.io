@@ -10,10 +10,11 @@ permalink: /about/
   <div class="about-text">
     <header>
       <h1 class="page-title"><span class="slash">/</span>about grace woods</h1>
-      <div class="page-sub">a human who chooses to work on neurotechnology for the future</div>
+      <div class="page-sub">building technical systems for people</div>
     </header>
     <div class="about-body reading">
-      <p>I'm an engineer and physicist who cares about charting new points of knowledge and information. Most of my work has been in developing technology that connects to the brain.</p>
+      <p>I'm an engineer and physicist who cares about where knowledge is headed and how to give it momentum. Most of my work has been in developing technology that connects to the brain, by building flexible neural implants during my PhD at Stanford and then focusing on process engineering for brain implants at Precision Neuroscience.</p>
+      <p>I recently left Precision to think about where I can be most useful as neurotechnology and AI start to converge. Next, I want to set technical direction, build things that scale, and see the difference they make. It should be as much about the people as it is about the technology.</p>
       <p>Outside work, I:</p>
       <ul>
         <li>climb rocks</li>
@@ -24,7 +25,5 @@ permalink: /about/
       <p>I tag posts and projects with <span class="tag tag-work">work</span> or <span class="tag tag-life">life</span> to guide the reader. If you're here about a job, my <a href="/resume/">résumé</a> is the short version. Otherwise, say hi on the <a href="/contact/">contact</a> page.</p>
     </div>
   </div>
-  {% comment %}Photo: drop an image at assets/images/about.jpg and uncomment.
-  <div class="about-photo"><img src="/assets/images/about.jpg" alt="grace woods"></div>
-  {% endcomment %}
+  <div class="about-photo">{% include site/portrait.svg %}</div>
 </div>

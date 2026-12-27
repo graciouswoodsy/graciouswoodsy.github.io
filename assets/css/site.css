@@ -133,11 +133,21 @@ div.row:hover { opacity: 1; }
 .post-footer a { color: var(--sub); }
 
 /* about */
-.about { display: flex; gap: 56px; align-items: flex-start; }
-.about-text { flex: 1 1 0; min-width: 0; max-width: 640px; display: flex; flex-direction: column; gap: 40px; }
+.about { display: flex; gap: 28px; align-items: flex-start; }
+.about-text { flex: 0 1 620px; min-width: 0; display: flex; flex-direction: column; gap: 40px; }
 .about-body { padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--header) 55%, transparent); }
-.about-photo { width: 380px; aspect-ratio: 380 / 500; flex-shrink: 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--edge); background: var(--panel); }
-.about-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* portrait: raised so the divider line meets the face; the rings must never be cut off by the page edge */
+.about-photo { width: 299px; flex-shrink: 0; margin-top: -42px; }
+.portrait { display: block; width: 100%; height: auto; }
+.portrait .ring { fill: none; stroke: color-mix(in srgb, var(--text) 68%, var(--bg)); stroke-width: 2.2; vector-effect: non-scaling-stroke; }
+.portrait .ring-outer { fill: var(--panel); }
+.portrait .ring-mid { stroke: var(--slash); stroke-width: 3; }
+/* no room for two columns: portrait goes above the title */
+@media (max-width: 1080px) {
+  .about { flex-direction: column-reverse; }
+  .about-text { flex: none; width: 100%; max-width: 620px; }
+  .about-photo { width: 220px; margin-top: 0; }
+}
 
 /* contact */
 .reasons { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 17px; color: var(--body); }
@@ -186,8 +196,6 @@ dl.skills { display: grid; grid-template-columns: 194px minmax(0, 1fr); column-g
   .main { padding: 36px 24px 48px; gap: 28px; }
   .hero h1 { font-size: 48px; }
   .previews { grid-template-columns: 1fr; row-gap: 36px; }
-  .about { flex-direction: column-reverse; }
-  .about-photo { width: 100%; max-width: 380px; }
   .rsec { grid-template-columns: 1fr; row-gap: 14px; }
   .role-head { flex-direction: column; gap: 4px; }
   .contact-row { flex-wrap: wrap; gap: 6px 16px; }
