@@ -25,6 +25,7 @@ One change should reach every page and post, so nobody has to restyle old conten
 
 - Colors and fonts are the `:root` tokens at the top of `assets/css/site.css`. Change them there and nowhere else.
 - Posts and pages hold content only: no `style` attributes, `<style>` blocks, or colors. If a post needs a look that doesn't exist, add it to `.prose` in `site.css` and to `_drafts/style-sample.md`.
+- On screens 1240px and wider, pictures in posts and project pages sit beside the text to avoid long vertical pages. This is automatic (`.prose` in `site.css`); put each picture before the paragraph it goes with. An italic paragraph right after a picture becomes its caption (`_includes/site/prose.html`).
 - `_drafts/style-sample.md` uses every element a post can contain. It is never published; the checks build it.
 - `scripts/check_design.rb` fails on styling outside the shared stylesheet, and on favicon colors that no longer match the tokens.
 - `scripts/check_pages.js` opens every built page at desktop and phone width and fails on low-contrast text or icons, sideways scrolling, and broken images. It saves screenshots and an all-pages overview (the `page-screenshots` artifact in CI).

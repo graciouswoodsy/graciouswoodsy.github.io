@@ -6,6 +6,10 @@ In Pages CMS, open **Projects list**, add or edit an entry, and save. Order in t
 
 To write a page for a project, open **Project pages**, edit the draft, and turn **Published** on when it's ready. In **Projects list**, set the entry's **Link** to `/projects/file-name/`; the row becomes a link once the page is published.
 
+## Adding pictures
+
+Put the picture just before the paragraph it goes with. On wide screens it sits beside that text; on phones it appears above it. For a caption, write a line in italics right under the picture. Remove location data from phone photos first, because the repo is public.
+
 ## Publishing a post
 
 To finish a post idea already in the list, open it under **Writing**, add the summary, text and tags, set **Date** to today, then turn **Published** on.

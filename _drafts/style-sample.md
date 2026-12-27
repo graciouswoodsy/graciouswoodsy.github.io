@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Style sample"
+subtitle: "A subtitle sits above the line, under the title"
 description: "An unpublished post that uses every element a post can contain, for checking design changes."
 tags: [work, life]
 ---
