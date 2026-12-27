@@ -14,7 +14,13 @@ permalink: /about/
     </header>
     <div class="about-body reading">
       <p>I'm an engineer and physicist who cares about charting new points of knowledge and information. Most of my work has been in developing technology that connects to the brain.</p>
-      <p>Outside work, [two or three things that fill your time].</p>
+      <p>Outside work, I:</p>
+      <ul>
+        <li>climb rocks</li>
+        <li>go on (very) long walks{% comment %} add link to the 37-mile walk post once it exists {% endcomment %}</li>
+        <li>create! pottery, art, design, etc.</li>
+        <li>think about systems in the human context (social, economics, technology)</li>
+      </ul>
       <p>I tag posts and projects with <span class="tag tag-work">work</span> or <span class="tag tag-life">life</span> to guide the reader. If you're here about a job, my <a href="/resume/">résumé</a> is the short version. Otherwise, say hi on the <a href="/contact/">contact</a> page.</p>
     </div>
   </div>
