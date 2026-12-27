@@ -12,6 +12,6 @@ permalink: /projects/
 {% include site/filters.html %}
 <div class="rows">
   {% for p in site.data.projects %}
-    {% include site/item-row.html url=p.url title=p.title desc=p.desc tags=p.tags date=p.date %}
+    {% include site/project-row.html project=p %}
   {% endfor %}
 </div>

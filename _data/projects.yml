@@ -5,10 +5,11 @@
   tags: [life]
   date: "2026"
   url: /projects/recovery/
-- title: this website
-  desc: building graceannwoods.com with claude, from a blank repo to the traces
-  tags: [work, life]
-  date: "2026"
+- title: flexible brain implants
+  desc: "my phd dissertation: recording brain activity over time"
+  tags: [work]
+  date: "2023"
+  url: /projects/dissertation/
 - title: gettothepoi.nt
   desc: explain-like-i'm-five summaries of the topics you love
   tags: [life]

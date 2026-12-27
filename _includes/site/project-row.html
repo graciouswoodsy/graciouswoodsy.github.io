@@ -1,0 +1,9 @@
+{%- comment -%} Link to a page on this site only once it is published, so drafts never give a dead link. {%- endcomment -%}
+{%- assign p = include.project -%}
+{%- assign url = p.url -%}
+{%- assign first = p.url | slice: 0 -%}
+{%- if first == "/" -%}
+  {%- assign target = site.pages | where: "url", p.url | first -%}
+  {%- unless target -%}{%- assign url = nil -%}{%- endunless -%}
+{%- endif -%}
+{% include site/item-row.html url=url title=p.title desc=p.desc tags=p.tags date=p.date %}

@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # Every page and post needs its own `title` and `description` front matter,
 # so search engines and link previews use them instead of scraping body text.
-# Redirect-only pages (meta refresh) are skipped.
+# Redirect-only pages (meta refresh) and unpublished posts are skipped.
 
 require "yaml"
 require "date"
@@ -22,6 +22,7 @@ Dir.chdir(root) do
     next if text.include?('http-equiv="refresh"') # redirect stub
 
     data = YAML.safe_load(match[1], permitted_classes: [Date, Time]) || {}
+    next if data["published"] == false # unpublished drafts can wait for their summary
     %w[title description].each do |key|
       value = data[key]
       errors << "#{path}: missing #{key}" unless value.is_a?(String) && !value.strip.empty?
