@@ -1,5 +1,9 @@
 # Pages CMS config: https://pagescms.org/docs/configuration/
 # Sign in at https://app.pagescms.org with GitHub and open this repo.
+settings:
+  content:
+    merge: true # keep front matter the form doesn't show, such as redirect_from
+
 media:
   input: assets/images
   output: /assets/images
@@ -40,8 +44,8 @@ content:
       - name: tags
         label: Tags
         type: select
-        list: true
         options:
+          multiple: true
           values: [work, life]
       - name: published
         label: Published
@@ -70,8 +74,8 @@ content:
       - name: tags
         label: Tags
         type: select
-        list: true
         options:
+          multiple: true
           values: [work, life]
       - name: date
         label: Date
