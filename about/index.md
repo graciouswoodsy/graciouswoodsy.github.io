@@ -23,7 +23,7 @@ permalink: /about/
         <li>think about systems in the human context (social, economics, technology)</li>
         <li>create! pottery, art, design, etc.</li>
       </ul>
-      <p>I tag posts and projects with <span class="tag tag-work">work</span> or <span class="tag tag-life">life</span> to guide the reader. My work history is on my <a href="/resume/">résumé</a>, and you can reach me through the <a href="/contact/">contact</a> page.</p>
+      <p>I tag posts and projects with <span class="tag tag-work">work</span> or <span class="tag tag-life">life</span>. My work history is on my <a href="/resume/">résumé</a>, and you can reach me through the <a href="/contact/">contact</a> page.</p>
     </div>
   </div>
 </div>
