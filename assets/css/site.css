@@ -26,11 +26,12 @@ a { color: var(--text); text-decoration: none; }
 /* hover/focus: links brighten toward the accent instead of fading */
 a { transition: color .15s, background-color .15s, border-color .15s; }
 a:hover, a:focus-visible { color: var(--hover); }
-.nav a:hover, .nav a:focus-visible, .socials a:hover, .socials a:focus-visible { color: var(--text); }
+.nav a:hover, .nav a:focus-visible { color: var(--text); }
+.socials a:hover, .socials a:focus-visible { color: var(--hover); }
 .nav a:hover .slash, .nav a:focus-visible .slash { color: var(--slash); }
 a.row:hover .row-title, a.row:focus-visible .row-title { color: var(--hover); }
 a.row:hover .row-date, a.row:focus-visible .row-date { color: var(--hover); }
-.contact-row:hover .name, .contact-row:hover .go, .contact-row:hover .ic { color: var(--hover); }
+.contact-row:is(:hover, :focus-visible) :is(.name, .go, .ic) { color: var(--hover); }
 .prose a:hover, .reading a:hover, .resume-contact a:hover { color: var(--hover); text-decoration: underline; text-underline-offset: 3px; }
 
 #traces { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 0; opacity: 0; transition: opacity 0.9s ease; }
