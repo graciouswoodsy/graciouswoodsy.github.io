@@ -108,7 +108,7 @@ div.row:hover { opacity: 1; }
 .prose ul, .prose ol, .reading ul { font-size: 18px; line-height: 1.7; color: var(--body); padding-left: 22px; margin: 0 0 22px; }
 .prose a, .reading a { color: var(--slash); }
 .prose blockquote { margin: 8px 0 22px; padding: 4px 0 4px 20px; border-left: 2px solid var(--slash); font-size: 20px; line-height: 1.6; color: var(--text); }
-.prose img { max-width: 100%; border-radius: 12px; }
+.prose img { max-width: 100%; max-height: 640px; border-radius: 12px; }
 .prose code { font-family: var(--mono); font-size: 0.85em; }
 .prose h4 { font-size: 17px; font-weight: 500; margin: 24px 0 8px; }
 .prose blockquote p:last-child { margin-bottom: 0; }

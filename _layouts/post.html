@@ -9,7 +9,7 @@ nav: writing
     <div class="post-meta"><span>{{ page.date | date: "%Y.%m.%d" }}</span>{% for t in page.tags %}<span class="tag tag-{{ t }}">{{ t }}</span>{% endfor %}</div>
   </header>
   <div class="prose">
-    {{ content }}
+    {% include site/prose.html html=content %}
   </div>
   <footer class="post-footer">
     {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | downcase }}</a>{% else %}<span></span>{% endif %}

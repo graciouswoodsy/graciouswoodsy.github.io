@@ -1,0 +1,5 @@
+{%- comment -%} Pages CMS saves an image and its italic caption as separate paragraphs. Join them so the caption style applies. {%- endcomment -%}
+{%- capture gap -%}/></p>
+
+<p><em>{%- endcapture -%}
+{{ include.html | replace: gap, "/><em>" }}

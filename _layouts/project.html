@@ -9,6 +9,6 @@ nav: projects
     <div class="post-meta"><span>{{ page.dates }}</span>{% for t in page.tags %}<span class="tag tag-{{ t }}">{{ t }}</span>{% endfor %}</div>
   </header>
   <div class="prose">
-    {{ content }}
+    {% include site/prose.html html=content %}
   </div>
 </article>
