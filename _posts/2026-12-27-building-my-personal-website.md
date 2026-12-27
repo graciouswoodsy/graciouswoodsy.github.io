@@ -19,10 +19,6 @@ I wanted to build a personal website throughout graduate school (2018-2023) beca
 
 I'm at a turning point in my career and taking time to reflect, so this feels like the time to say hello. :)
 
-### Why Jekyll?
-
-Someone that knows more than I do recommended it. I have found it simple to use and great for blogging. I particularly appreciate that it aligns with free hosting with GitHub Pages and has Markdown support.
-
 ### No more writing code by hand!
 
 Setting up the site was straightforward. I have been working with Claude on various projects and am now comfortable using Claude as a thinking/developing partner for my website.
