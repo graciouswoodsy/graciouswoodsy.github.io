@@ -1,14 +1,16 @@
 ---
 layout: project
 title: Flexible brain implants
-subtitle: An experimental condensed matter physicist builds neurotechnology to understand senescence.
+subtitle: >-
+  An experimental condensed matter physicist builds neurotechnology to
+  understand senescence.
 description: >-
   Grace Woods's Stanford PhD dissertation: building flexible brain implants to
   study aging, Alzheimer's disease, and cane toads.
 dates: 2018–2023
 tags:
   - work
-published: false
+published: true
 ---
 ### My story
 
