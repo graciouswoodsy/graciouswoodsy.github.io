@@ -136,7 +136,7 @@ div.row:hover { opacity: 1; }
 /* The portrait floats and the text follows its outline. It hangs 207px past the text column,
    so lines below it run a little wider without getting hard to read. */
 .about { display: flow-root; max-width: 740px; margin-right: 207px; }
-.about header { margin-bottom: 40px; }
+.about header { margin-bottom: 24px; }
 .about-body::before { content: ""; display: flow-root; height: 1px; margin-bottom: 24px; background: color-mix(in srgb, var(--header) 55%, transparent); }
 /* raised so the divider line meets the face; the rings must never be cut off by the page edge */
 .about-photo { float: right; width: 299px; margin: -42px -207px 0 28px; shape-margin: 26px;
