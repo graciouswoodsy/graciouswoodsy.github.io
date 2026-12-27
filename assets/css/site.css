@@ -124,7 +124,9 @@ div.row:hover { opacity: 1; }
 .prose iframe, .prose video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0 0 22px; border: 0; border-radius: 12px; background: var(--panel); }
 /* wide screens: pictures sit in the space beside the text, level with whatever follows them */
 @media screen and (min-width: 1240px) {
-  .prose { --gap: 40px; --side: min(380px, calc(100vw - var(--sidebar) - 64px - 680px - var(--gap) - 32px)); display: flow-root; }
+  .post { --gap: 40px; --side: min(380px, calc(100vw - var(--sidebar) - 64px - 680px - var(--gap) - 32px)); }
+  .post:has(.prose img, .prose figure) .post-header { width: calc(100% + var(--gap) + var(--side)); }
+  .prose { display: flow-root; }
   .prose > p:has(> img:first-child), .prose > figure { float: right; clear: right; width: var(--side); margin: 8px calc(-1 * (var(--side) + var(--gap))) 32px 0; }
   .prose > p > img:first-child, .prose > figure img { display: block; max-height: 380px; }
 }
@@ -134,6 +136,7 @@ div.row:hover { opacity: 1; }
 .post { max-width: 680px; display: flex; flex-direction: column; gap: 28px; }
 .post-header { display: flex; flex-direction: column; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid color-mix(in srgb, var(--header) 55%, transparent); }
 .post-header h1 { margin: 0; font-size: 44px; font-weight: 500; line-height: 1.1; letter-spacing: -0.025em; }
+.post-sub { margin: 0; font-size: 20px; line-height: 1.5; color: var(--body); }
 .post-meta { display: flex; align-items: center; gap: 12px; font-family: var(--mono); font-size: 13px; color: var(--sub); }
 .post-footer { display: flex; justify-content: space-between; padding-top: 24px; border-top: 1px solid var(--divider); font-family: var(--mono); font-size: 13px; }
 .post-footer a { color: var(--sub); }

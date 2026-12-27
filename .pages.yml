@@ -29,6 +29,10 @@ content:
         label: Title
         type: string
         required: true
+      - name: subtitle
+        label: Subtitle
+        description: Optional line under the title.
+        type: string
       - name: description
         label: Summary
         description: One or two sentences (about 150 characters). Shown in Google results and link previews.
@@ -73,6 +77,10 @@ content:
         label: Title
         type: string
         required: true
+      - name: subtitle
+        label: Subtitle
+        description: Optional line under the title.
+        type: string
       - name: description
         label: Summary
         description: One or two sentences (about 150 characters). Shown in Google results and link previews.
