@@ -43,6 +43,7 @@ exclude:
   - CNAME
   - README.md
   - RECOVERY_EDITING.md
+  - PUBLISHING.md
   - CLAUDE.md
   - scripts
   - vendor

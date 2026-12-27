@@ -28,7 +28,7 @@ One change should reach every page and post, so nobody has to restyle old conten
 - `_drafts/style-sample.md` uses every element a post can contain. It is never published; the checks build it.
 - `scripts/check_design.rb` fails on styling outside the shared stylesheet, and on favicon colors that no longer match the tokens.
 - `scripts/check_pages.js` opens every built page at desktop and phone width and fails on low-contrast text or icons, sideways scrolling, and broken images. It saves screenshots and an all-pages overview (the `page-screenshots` artifact in CI).
-- Still manual on a recolor: `assets/images/favicon.svg` and the link-preview image (`assets/images/share-v3.png`).
+- Still manual on a recolor: `assets/images/favicon.svg`, the link-preview image (`assets/images/share-v3.png`), and the About portrait (`assets/images/about-portrait.webp`), whose sweater is tinted toward `--bg` where it fades out. Its rings (`_includes/site/portrait.svg`) follow the tokens.
 - The recovery page has its own look on purpose, and both checks skip it. The résumé's print colors are also separate.
 
 ## Local setup
