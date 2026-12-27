@@ -13,7 +13,7 @@ permalink: /about/
       <div class="page-sub">building technical systems for people</div>
     </header>
     <div class="about-body reading">
-      <p>I'm an engineer and physicist who cares about where knowledge is headed and how to give it momentum. Most of my work has been in developing technology that connects to the brain. During my PhD at Stanford, I built flexible neural implants. At Precision Neuroscience, I worked on brain implants across materials, process development, testing, and failure analysis, extending into in vivo studies.</p>
+      <p>I'm an engineer and physicist who cares about where knowledge is headed and how to give it momentum. Most of my work has been in developing technology that connects to the brain. During my PhD at Stanford, I built flexible neural implants to uncover longitudinal neuronal representations of Alzheimer's disease. At Precision Neuroscience, I worked on brain implants across materials, process development, testing, and failure analysis, extending into in vivo studies.</p>
       <p>I recently left Precision to think about where I can be most useful as neurotechnology and AI start to converge. Next, I want to set technical direction, build things that scale, and see the difference they make. It should be as much about the people as it is about the technology.</p>
       <p>Outside work, I:</p>
       <ul>
