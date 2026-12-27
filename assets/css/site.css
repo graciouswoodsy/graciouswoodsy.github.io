@@ -133,20 +133,22 @@ div.row:hover { opacity: 1; }
 .post-footer a { color: var(--sub); }
 
 /* about */
-.about { display: flex; gap: 28px; align-items: flex-start; }
-.about-text { flex: 0 1 620px; min-width: 0; display: flex; flex-direction: column; gap: 40px; }
-.about-body { padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--header) 55%, transparent); }
-/* portrait: raised so the divider line meets the face; the rings must never be cut off by the page edge */
-.about-photo { width: 299px; flex-shrink: 0; margin-top: -42px; }
+/* The portrait floats and the text follows its outline. It hangs 207px past the text column,
+   so lines below it run a little wider without getting hard to read. */
+.about { display: flow-root; max-width: 740px; margin-right: 207px; }
+.about header { margin-bottom: 40px; }
+.about-body::before { content: ""; display: flow-root; height: 1px; margin-bottom: 24px; background: color-mix(in srgb, var(--header) 55%, transparent); }
+/* raised so the divider line meets the face; the rings must never be cut off by the page edge */
+.about-photo { float: right; width: 299px; margin: -42px -207px 0 28px; shape-margin: 26px;
+  shape-outside: polygon(18px 0, 18px 105px, 36px 193px, 48px 240px, 78px 262px, 78px 284px, 56px 298px, 34px 326px, 28px 356px, 14px 412px, 299px 412px, 299px 0) border-box; }
 .portrait { display: block; width: 100%; height: auto; }
 .portrait .ring { fill: none; stroke: color-mix(in srgb, var(--text) 68%, var(--bg)); stroke-width: 2.2; vector-effect: non-scaling-stroke; }
 .portrait .ring-outer { fill: var(--panel); }
 .portrait .ring-mid { stroke: var(--slash); stroke-width: 3; }
 /* no room for two columns: portrait goes above the title */
 @media (max-width: 1080px) {
-  .about { flex-direction: column-reverse; }
-  .about-text { flex: none; width: 100%; max-width: 620px; }
-  .about-photo { width: 220px; margin-top: 0; }
+  .about { max-width: 620px; margin-right: 0; }
+  .about-photo { float: none; width: 220px; margin: 0 0 28px; }
 }
 
 /* contact */

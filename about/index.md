@@ -7,6 +7,7 @@ nav: about
 permalink: /about/
 ---
 <div class="about">
+  <div class="about-photo">{% include site/portrait.svg %}</div>
   <div class="about-text">
     <header>
       <h1 class="page-title"><span class="slash">/</span>about grace woods</h1>
@@ -19,11 +20,10 @@ permalink: /about/
       <ul>
         <li>climb rocks</li>
         <li>go on (very) long walks{% comment %} add link to the 37-mile walk post once it exists {% endcomment %}</li>
-        <li>create! pottery, art, design, etc.</li>
         <li>think about systems in the human context (social, economics, technology)</li>
+        <li>create! pottery, art, design, etc.</li>
       </ul>
       <p>I tag posts and projects with <span class="tag tag-work">work</span> or <span class="tag tag-life">life</span> to guide the reader. If you're here about a job, my <a href="/resume/">résumé</a> is the short version. Otherwise, say hi on the <a href="/contact/">contact</a> page.</p>
     </div>
   </div>
-  <div class="about-photo">{% include site/portrait.svg %}</div>
 </div>
