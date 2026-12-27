@@ -122,6 +122,12 @@ div.row:hover { opacity: 1; }
 .prose img + em, .prose figcaption { display: block; margin-top: 10px; font: 13px/1.6 var(--mono); color: var(--sub); }
 .prose figure { margin: 0 0 22px; }
 .prose iframe, .prose video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0 0 22px; border: 0; border-radius: 12px; background: var(--panel); }
+/* wide screens: pictures sit in the space beside the text, level with whatever follows them */
+@media screen and (min-width: 1240px) {
+  .prose { --gap: 40px; --side: min(380px, calc(100vw - var(--sidebar) - 64px - 680px - var(--gap) - 32px)); display: flow-root; }
+  .prose > p:has(> img:first-child), .prose > figure { float: right; clear: right; width: var(--side); margin: 8px calc(-1 * (var(--side) + var(--gap))) 32px 0; }
+  .prose > p > img:first-child, .prose > figure img { display: block; max-height: 380px; }
+}
 
 /* post */
 .back { font-family: var(--mono); font-size: 13px; color: var(--sub); }
