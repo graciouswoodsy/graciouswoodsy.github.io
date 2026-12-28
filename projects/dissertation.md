@@ -1,8 +1,8 @@
 ---
 layout: project
-title: Flexible brain implants
+title: flexible brain implants
 subtitle: >-
-  An experimental condensed matter physicist builds neurotechnology to
+  an experimental condensed matter physicist builds neurotechnology to
   understand senescence.
 description: >-
   Grace Woods's Stanford PhD dissertation: building flexible brain implants to
@@ -16,7 +16,7 @@ published: true
 
 ![Grace Woods taking a selfie with labmates in white coats around a lab bench, their faces covered with emojis](/assets/images/dissertation/lab-selfie.jpg)
 
-*First implantation with labmates in 2019. I suggested we name our mouse "Elon Mouse-k".*
+*first implantation with labmates in 2019. I suggested we name our mouse "Elon Mouse-k".*
 
 My training before my PhD was primarily in experimental condensed matter physics at UC Santa Cruz. I loved the challenge of developing new models of understanding materials while using my hands and guiding exploration for the purpose of **making technology useful to people.**
 
@@ -30,7 +30,7 @@ During my PhD in Applied Physics, I set out to test common assumptions about fle
 
 ![A hand holding a round wafer patterned with rows of thin probes under yellow light](/assets/images/dissertation/wafer.jpg)
 
-*Wafer-scale view of finished mesh electronics prior to being released and implanted. (Hand is mine.)*
+*wafer-scale view of finished mesh electronics prior to being released and implanted (hand is mine)*
 
 Some tools claim to follow single neurons in detail, but only for a short time. Others follow a brain over long periods, but can't pick out single neurons. Aging (senescence) and Alzheimer's disease develop slowly, so studying them requires both. My dissertation explored flexible electronics as a way to close that gap.
 
@@ -38,7 +38,7 @@ Some tools claim to follow single neurons in detail, but only for a short time. 
 
 ![A black mouse standing on a white foam ball in front of a screen](/assets/images/dissertation/mouse-vr-rig.jpg)
 
-*A mouse on the virtual reality rig.*
+*one of our mice on our virtual reality rig!*
 
 - **The implants.** A flexible mesh electronics probe that is closer to the softness of brain tissue than a conventional silicon probe. I developed these soft electronics via process optimization and device architecture.
 - **A better way to connect them.** I replaced a manual method with a silk-screen process and a standard connector.
@@ -49,7 +49,7 @@ Some tools claim to follow single neurons in detail, but only for a short time. 
 
 ![A cane toad held up in a purple-gloved hand, with a small clear tab on its head](/assets/images/dissertation/cane-toad.jpg)
 
-*A cane toad from the recordings.*
+*one of our cane toads waving post-implantation, ready to share its neural data*
 
 - **Aging and Alzheimer's disease.** I recorded single neurons over time in healthy mice and in a mouse model of Alzheimer's, both at rest and while navigating in virtual reality.
 - **Cane toads.** With collaborators (Daniel Shaykevich), I adapted the implants to record from awake toads, which are rarely studied this way and contribute to questions around the evolutionary biology of spatial navigation across species.
